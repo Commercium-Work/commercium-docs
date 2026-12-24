@@ -1,62 +1,85 @@
 ---
-title: คู่มือการใช้งาน Commercium
-description: แหล่งเรียนรู้การใช้งานหลังบ้านร้านค้าออนไลน์ Commercium ภาษาไทย ควบคู่กับวิดีโอสาธิตบน YouTube
+title: คู่มือการใช้งาน
+description: Commercium — premium online store websites · เว็บไซต์ร้านค้าออนไลน์ระดับพรีเมียม
 template: splash
 hero:
-  tagline: คู่มือการใช้งานระบบหลังบ้าน Commercium ภาษาไทย อ่านขั้นตอนทีละข้อหรือดูวิดีโอสาธิตควบคู่กันได้เลย
+  tagline: ค้นหาวิธีตั้งค่าร้าน จัดการออเดอร์ และดูขั้นตอนควบคู่กับวิดีโอสาธิต YouTube
   actions:
     - text: เริ่มอ่านคู่มือ
       link: /getting-started/admin-overview-login/
       icon: right-arrow
-    - text: ดูวิดีโอสอนทั้งหมดบน YouTube
-      link: https://www.youtube.com/@commercium-th
+    - text: ดูเพลย์ลิสต์วิดีโอสอน
+      link: '#youtube-playlists'
       icon: external
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import YouTubePlaylists from '../../components/YouTubePlaylists.astro';
 
-## หมวดหมู่คู่มือทั้งหมด (10 หมวด)
+<div class="hc-quick">
+  <span class="hc-quick-label">คำค้นยอดนิยม:</span>
+  <a href="/payment-shipping-tax/promptpay-setup/">ตั้งค่า PromptPay</a>
+  <a href="/products/add-product/">เพิ่มสินค้า</a>
+  <a href="/customers-marketing-seo/coupons-and-bogo/">คูปอง &amp; ซื้อ 1 แถม 1</a>
+  <a href="/payment-shipping-tax/thailand-post-and-couriers/">ไปรษณีย์ไทย &amp; Kerry/Flash</a>
+  <a href="/reports-permissions-system/staff-and-permissions/">เพิ่ม/ถอดสิทธิ์พนักงาน</a>
+  <a href="/getting-started/change-domain/">เปลี่ยนโดเมน</a>
+</div>
 
-<CardGrid>
-  <Card title="1. เริ่มต้นใช้งานและตั้งค่าร้าน" icon="setting">
-    เข้าสู่ระบบหลังบ้าน ข้อมูลร้าน โลโก้ ฟอนต์ไทย ปี พ.ศ. และการเปลี่ยนโดเมน
-    <br />[เปิดหมวด →](/getting-started/admin-overview-login/)
-  </Card>
-  <Card title="2. สินค้า แค็ตตาล็อก และสต็อก" icon="add-document">
-    หมวดหมู่ คุณลักษณะ สินค้าทุกประเภท รูป/วิดีโอ/SEO คลังสินค้า และการนำเข้า CSV/มาร์เก็ตเพลส
-    <br />[เปิดหมวด →](/products/add-product/)
-  </Card>
-  <Card title="3. ออเดอร์ จัดส่ง และการคืนสินค้า" icon="list-format">
-    ตรวจสลิป ออกใบแจ้งหนี้ จัดส่ง กรอกเลขพัสดุ คืนเงิน และจัดการคำขอคืนสินค้า RMA
-    <br />[เปิดหมวด →](/orders-and-returns/manage-orders-invoices/)
-  </Card>
-  <Card title="4. รับเงิน ค่าส่ง และภาษี" icon="approve-check-circle">
-    PromptPay โอนธนาคาร COD บัตรเครดิต ส่งฟรี ไปรษณีย์ไทย Kerry/Flash และ VAT 7%
-    <br />[เปิดหมวด →](/payment-shipping-tax/promptpay-setup/)
-  </Card>
-  <Card title="5. ลูกค้า การตลาด และ SEO" icon="rocket">
-    คูปอง ซื้อ 1 แถม 1 ลดราคาทั้งหมวด รีวิว PDPA อีเมลการตลาด SEO Sitemap และ Facebook Pixel
-    <br />[เปิดหมวด →](/customers-marketing-seo/coupons-and-bogo/)
-  </Card>
-  <Card title="6. ตกแต่งหน้าร้าน ธีม และ CMS" icon="open-book">
-    เปลี่ยนธีม แบนเนอร์ หน้าเกี่ยวกับเรา นโยบายร้าน แถบประกาศ และ Magic AI
-    <br />[เปิดหมวด →](/storefront-design/themes-and-banners/)
-  </Card>
-  <Card title="7. รายงาน สิทธิ์ผู้ใช้ และระบบ" icon="bars">
-    แดชบอร์ด รายงานยอดขาย เพิ่ม/ถอดสิทธิ์พนักงาน หลายภาษา สกุลเงิน อีเมล Captcha และ API
-    <br />[เปิดหมวด →](/reports-permissions-system/reports-and-dashboard/)
-  </Card>
-  <Card title="8. ระบบเสริม POS และ B2B" icon="star">
-    สาขา แคชเชียร์ บาร์โค้ด รายงานกะ บริษัทลูกค้าขายส่ง วงเงินเครดิต และใบเสนอราคา RFQ
-    <br />[เปิดหมวด →](/addons-pos-b2b/pos-setup-and-reports/)
-  </Card>
-  <Card title="9. คู่มือหน้าร้านสำหรับลูกค้า" icon="document">
-    ลิงก์และวิดีโอส่งต่อให้ลูกค้าทั่วไป (B2C) และลูกค้าองค์กร (B2B)
-    <br />[เปิดหมวด →](/buyer-guide/b2c-shopping-guide/)
-  </Card>
-  <Card title="10. แก้ไขปัญหาที่พบบ่อย (FAQ)" icon="information">
-    รวมวิธีแก้ปัญหาเร่งด่วน เช่น ลืมรหัสผ่าน PDF เพี้ยน สินค้ากดซื้อไม่ได้ และ 404
-    <br />[เปิดหมวด →](/troubleshooting-faq/common-issues/)
-  </Card>
-</CardGrid>
+<section class="hc-section">
+  <h2>หมวดหมู่คู่มือทั้งหมด (10 หมวด · 38 หน้า)</h2>
+  <div class="hc-grid">
+    <a href="/getting-started/admin-overview-login/" class="hc-card">
+      <span class="hc-num">01 · 5 หน้า</span>
+      <h3>เริ่มต้นใช้งานและตั้งค่าร้าน</h3>
+      <p>เข้าหลังบ้าน ชื่อร้าน โลโก้ ฟอนต์ไทย ปี พ.ศ. และการเปลี่ยนโดเมน</p>
+    </a>
+    <a href="/products/add-product/" class="hc-card">
+      <span class="hc-num">02 · 6 หน้า</span>
+      <h3>สินค้า แค็ตตาล็อก และสต็อก</h3>
+      <p>หมวดหมู่ คุณลักษณะ สินค้าทุกประเภท รูป/วิดีโอ/SEO คลัง และ CSV</p>
+    </a>
+    <a href="/orders-and-returns/manage-orders-invoices/" class="hc-card">
+      <span class="hc-num">03 · 4 หน้า</span>
+      <h3>ออเดอร์ จัดส่ง และการคืนสินค้า</h3>
+      <p>ตรวจสลิป อินวอยซ์ เลขพัสดุ เอกสารใบปะหน้า คืนเงิน และ RMA</p>
+    </a>
+    <a href="/payment-shipping-tax/promptpay-setup/" class="hc-card">
+      <span class="hc-num">04 · 5 หน้า</span>
+      <h3>รับเงิน ค่าส่ง และภาษี</h3>
+      <p>PromptPay โอนธนาคาร COD บัตรเครดิต ส่งฟรี ไปรษณีย์ไทย และ VAT</p>
+    </a>
+    <a href="/customers-marketing-seo/coupons-and-bogo/" class="hc-card">
+      <span class="hc-num">05 · 6 หน้า</span>
+      <h3>ลูกค้า การตลาด และ SEO</h3>
+      <p>คูปอง ซื้อ 1 แถม 1 ลดราคาทั้งหมวด รีวิว PDPA Facebook Pixel</p>
+    </a>
+    <a href="/storefront-design/themes-and-banners/" class="hc-card">
+      <span class="hc-num">06 · 3 หน้า</span>
+      <h3>ตกแต่งหน้าร้าน ธีม และ CMS</h3>
+      <p>เปลี่ยนธีม แบนเนอร์ หน้าเกี่ยวกับเรา นโยบาย และ Magic AI</p>
+    </a>
+    <a href="/reports-permissions-system/reports-and-dashboard/" class="hc-card">
+      <span class="hc-num">07 · 4 หน้า</span>
+      <h3>รายงาน สิทธิ์ผู้ใช้ และระบบ</h3>
+      <p>แดชบอร์ด ส่งออกรายงาน เพิ่ม/ถอดสิทธิ์พนักงาน หลายภาษา และ API</p>
+    </a>
+    <a href="/addons-pos-b2b/pos-setup-and-reports/" class="hc-card hc-card-addon">
+      <span class="hc-num">08 · ระบบเสริม</span>
+      <h3>ขายหน้าร้าน (POS) และขายส่ง (B2B)</h3>
+      <p>สาขา แคชเชียร์ บาร์โค้ด รายงานกะ วงเงินเครดิต และใบเสนอราคา RFQ</p>
+    </a>
+    <a href="/buyer-guide/b2c-shopping-guide/" class="hc-card">
+      <span class="hc-num">09 · 2 หน้า</span>
+      <h3>คู่มือหน้าร้านสำหรับลูกค้า</h3>
+      <p>ลิงก์และคลิปส่งต่อให้ลูกค้าทั่วไป (B2C) และลูกค้าองค์กร (B2B)</p>
+    </a>
+    <a href="/troubleshooting-faq/common-issues/" class="hc-card">
+      <span class="hc-num">10 · 1 หน้า</span>
+      <h3>แก้ไขปัญหาที่พบบ่อย (FAQ)</h3>
+      <p>ลืมรหัสผ่าน PDF เพี้ยน สินค้ากดซื้อไม่ได้ อีเมลไม่เข้า และ 404</p>
+    </a>
+  </div>
+</section>
+
+<YouTubePlaylists />

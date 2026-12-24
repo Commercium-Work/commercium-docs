@@ -1,0 +1,674 @@
+{
+  "channel": {
+    "id": "UChsNrgmoQJI0h0RcZlFKJOg",
+    "title": "Commercium",
+    "handle": "@commercium-th",
+    "url": "https://www.youtube.com/@commercium-th"
+  },
+  "syncedAt": "2026-12-24T08:12:48Z",
+  "playlistCount": 10,
+  "videoCount": 73,
+  "playlists": [
+    {
+      "id": "PLeXqndZJcKAs",
+      "order": 1,
+      "slug": "admin-getting-started",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "1. เริ่มต้นใช้งานและตั้งค่าร้านพื้นฐาน",
+      "title": "คู่มือหลังบ้าน Commercium — เริ่มต้นใช้งานและตั้งค่าร้านพื้นฐาน",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับการเริ่มต้นใช้งานและตั้งค่าร้านพื้นฐาน ครอบคลุมภาพรวมระบบ เมนูหลังบ้านและการนำทาง โปรไฟล์ผู้ดูแล แดชบอร์ดสถิติร้านค้า การตั้งค่าช่องทางขาย และการตั้งค่าภาษาไทยและฟอนต์",
+      "url": "https://www.youtube.com/playlist?list=PLeXqndZJcKAs",
+      "videoCount": 6,
+      "coverVideoId": "_Xamzy7CnLA",
+      "videos": [
+        {
+          "id": "_Xamzy7CnLA",
+          "title": "แนะนำระบบร้านค้าออนไลน์ Commercium ครบวงจร ทั้งหน้าร้านและระบบบริหารหลังบ้าน",
+          "fullTitle": "แนะนำระบบร้านค้าออนไลน์ Commercium ครบวงจร ทั้งหน้าร้านและระบบบริหารหลังบ้าน",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=_Xamzy7CnLA&list=PLeXqndZJcKAs"
+        },
+        {
+          "id": "DtYiGZCsAtU",
+          "title": "EP02 ภาพรวมเมนูหลังบ้าน Commercium ทั้งหมดและการนำทาง ใน 8 ขั้นตอน",
+          "fullTitle": "EP02 ภาพรวมเมนูหลังบ้าน Commercium ทั้งหมดและการนำทาง ใน 8 ขั้นตอน | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=DtYiGZCsAtU&list=PLeXqndZJcKAs"
+        },
+        {
+          "id": "Zu9wCVj96lA",
+          "title": "EP03 เข้าสู่ระบบหลังบ้าน ตั้งค่าโปรไฟล์ผู้ดูแล เปลี่ยนรหัสผ่าน และเลือกภาษาไทย",
+          "fullTitle": "EP03 เข้าสู่ระบบหลังบ้าน ตั้งค่าโปรไฟล์ผู้ดูแล เปลี่ยนรหัสผ่าน และเลือกภาษาไทย | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=Zu9wCVj96lA&list=PLeXqndZJcKAs"
+        },
+        {
+          "id": "x8btH8Xy1wM",
+          "title": "EP04 อ่านแดชบอร์ดและสถิติร้านค้า ยอดขาย ออเดอร์ ลูกค้า และสินค้าขายดี",
+          "fullTitle": "EP04 อ่านแดชบอร์ดและสถิติร้านค้า ยอดขาย ออเดอร์ ลูกค้า และสินค้าขายดี | Commercium",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=x8btH8Xy1wM&list=PLeXqndZJcKAs"
+        },
+        {
+          "id": "2_5RA0kQukU",
+          "title": "EP05 ตั้งค่าช่องทางขาย ชื่อร้าน โลโก้ โดเมน และเชื่อมคลังหลายสาขา",
+          "fullTitle": "EP05 ตั้งค่าช่องทางขาย ชื่อร้าน โลโก้ โดเมน และเชื่อมคลังหลายสาขา | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=2_5RA0kQukU&list=PLeXqndZJcKAs"
+        },
+        {
+          "id": "N1jDY3HqZTE",
+          "title": "EP06 ตั้งค่าภาษาไทย ฟอนต์ ปฏิทิน พ.ศ. และเอกสาร PDF ภาษาไทย",
+          "fullTitle": "EP06 ตั้งค่าภาษาไทย ฟอนต์ ปฏิทิน พ.ศ. และเอกสาร PDF ภาษาไทย | Commercium",
+          "position": 5,
+          "url": "https://www.youtube.com/watch?v=N1jDY3HqZTE&list=PLeXqndZJcKAs"
+        }
+      ]
+    },
+    {
+      "id": "PLdSd60P9HiIA",
+      "order": 2,
+      "slug": "admin-products-catalog",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "2. สินค้า แค็ตตาล็อก และสต็อก",
+      "title": "คู่มือหลังบ้าน Commercium — สินค้า แค็ตตาล็อก และสต็อก",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับการจัดการสินค้า แค็ตตาล็อก และสต็อก ครอบคลุมการจัดหมวดหมู่ คุณลักษณะสินค้า สินค้าทุกประเภท (Simple, Configurable, Bundle, Grouped, Virtual, Downloadable, Booking) รูปภาพและวิดีโอ สินค้าที่เกี่ยวข้อง ราคากลุ่มลูกค้า SEO หน้าสินค้า คลังสินค้าหลายคลัง การแสดงผลสินค้า และการนำเข้าข้อมูลจากมาร์เก็ตเพลสและไฟล์ CSV",
+      "url": "https://www.youtube.com/playlist?list=PLdSd60P9HiIA",
+      "videoCount": 20,
+      "coverVideoId": "iQgrt5wl91Q",
+      "videos": [
+        {
+          "id": "iQgrt5wl91Q",
+          "title": "จัดหมวดหมู่และตั้งค่าสินค้าหลายตัวเลือก (สี ไซส์) ให้ลูกค้าค้นหาง่าย ใน 9 ขั้นตอน",
+          "fullTitle": "จัดหมวดหมู่และตั้งค่าสินค้าหลายตัวเลือก (สี ไซส์) ให้ลูกค้าค้นหาง่าย ใน 9 ขั้นตอน | Commercium",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=iQgrt5wl91Q&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "W1JLNe81krw",
+          "title": "สร้างสินค้าแบบชุด (Bundle) ใน 12 ขั้นตอน",
+          "fullTitle": "สร้างสินค้าแบบชุด (Bundle) ใน 12 ขั้นตอน | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=W1JLNe81krw&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "itUhXTUlUlM",
+          "title": "สร้างสินค้าแบบกลุ่ม (Grouped) ใน 10 ขั้นตอน",
+          "fullTitle": "สร้างสินค้าแบบกลุ่ม (Grouped) ใน 10 ขั้นตอน | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=itUhXTUlUlM&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "ed98nJNZFGE",
+          "title": "สร้างสินค้าแบบเสมือน (Virtual) ขายบริการไม่ต้องจัดส่ง ใน 10 ขั้นตอน",
+          "fullTitle": "สร้างสินค้าแบบเสมือน (Virtual) ขายบริการไม่ต้องจัดส่ง ใน 10 ขั้นตอน | Commercium",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=ed98nJNZFGE&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "Sii-WOftKFo",
+          "title": "สร้างสินค้าแบบดาวน์โหลด (Downloadable) ขายไฟล์ดิจิทัลส่งมอบทันที ใน 10 ขั้นตอน",
+          "fullTitle": "สร้างสินค้าแบบดาวน์โหลด (Downloadable) ขายไฟล์ดิจิทัลส่งมอบทันที ใน 10 ขั้นตอน | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=Sii-WOftKFo&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "twKvlVPFaeE",
+          "title": "สร้างสินค้าแบบจองคิว (Booking) เปิดจองนัดหมายออนไลน์ ใน 10 ขั้นตอน",
+          "fullTitle": "สร้างสินค้าแบบจองคิว (Booking) เปิดจองนัดหมายออนไลน์ ใน 10 ขั้นตอน | Commercium",
+          "position": 5,
+          "url": "https://www.youtube.com/watch?v=twKvlVPFaeE&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "7-4TIzJi5po",
+          "title": "เกร็ดหลังบ้าน 1/4: เพิ่มรูปและวิดีโอให้หน้าสินค้าน่าสนใจ",
+          "fullTitle": "เกร็ดหลังบ้าน 1/4: เพิ่มรูปและวิดีโอให้หน้าสินค้าน่าสนใจ | Commercium",
+          "position": 6,
+          "url": "https://www.youtube.com/watch?v=7-4TIzJi5po&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "goNWpF2ywTs",
+          "title": "เกร็ดหลังบ้าน 2/4: ตั้งสินค้าที่เกี่ยวข้อง อัปเซล และครอสเซล",
+          "fullTitle": "เกร็ดหลังบ้าน 2/4: ตั้งสินค้าที่เกี่ยวข้อง อัปเซล และครอสเซล | Commercium",
+          "position": 7,
+          "url": "https://www.youtube.com/watch?v=goNWpF2ywTs&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "k0vBwbXm_aQ",
+          "title": "เกร็ดหลังบ้าน 3/4: ตั้งราคาตามกลุ่มลูกค้า (Customer Group Price)",
+          "fullTitle": "เกร็ดหลังบ้าน 3/4: ตั้งราคาตามกลุ่มลูกค้า (Customer Group Price) | Commercium",
+          "position": 8,
+          "url": "https://www.youtube.com/watch?v=k0vBwbXm_aQ&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "_swqOXAENnk",
+          "title": "เกร็ดหลังบ้าน 4/4: ตั้งค่า SEO หน้าสินค้า (Meta Title / Keywords / Description)",
+          "fullTitle": "เกร็ดหลังบ้าน 4/4: ตั้งค่า SEO หน้าสินค้า (Meta Title / Keywords / Description) | Commercium",
+          "position": 9,
+          "url": "https://www.youtube.com/watch?v=_swqOXAENnk&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "ktryTYauQsk",
+          "title": "EP07 สร้างและจัดโครงสร้างหมวดหมู่สินค้า (Categories) และลำดับการแสดงผล ใน 6 ขั้นตอน",
+          "fullTitle": "EP07 สร้างและจัดโครงสร้างหมวดหมู่สินค้า (Categories) และลำดับการแสดงผล ใน 6 ขั้นตอน | Commercium",
+          "position": 10,
+          "url": "https://www.youtube.com/watch?v=ktryTYauQsk&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "Ytk1En1fIv4",
+          "title": "สร้างสินค้าใหม่ให้ขึ้นหน้าร้านใน 12 ขั้นตอน (สินค้าทั่วไป Simple)",
+          "fullTitle": "สร้างสินค้าใหม่ให้ขึ้นหน้าร้านใน 12 ขั้นตอน (สินค้าทั่วไป Simple) | Commercium",
+          "position": 11,
+          "url": "https://www.youtube.com/watch?v=Ytk1En1fIv4&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "m9edmINfFYY",
+          "title": "สร้างสินค้าหลายสี หลายขนาด (Configurable) ใน 13 ขั้นตอน",
+          "fullTitle": "สร้างสินค้าหลายสี หลายขนาด (Configurable) ใน 13 ขั้นตอน | Commercium",
+          "position": 12,
+          "url": "https://www.youtube.com/watch?v=m9edmINfFYY&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "ec_da60ZYmg",
+          "title": "เพิ่มรูปสินค้าให้คม เรียงลำดับถูก ใส่ Alt ใน 10 ขั้นตอน",
+          "fullTitle": "เพิ่มรูปสินค้าให้คม เรียงลำดับถูก ใส่ Alt ใน 10 ขั้นตอน | Commercium",
+          "position": 13,
+          "url": "https://www.youtube.com/watch?v=ec_da60ZYmg&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "4y1Rd1fVqKc",
+          "title": "EP08 จัดการคุณลักษณะสินค้า (Attributes) และกลุ่มคุณลักษณะ (Attribute Families) ใน 6 ขั้นตอน | Commer",
+          "fullTitle": "EP08 จัดการคุณลักษณะสินค้า (Attributes) และกลุ่มคุณลักษณะ (Attribute Families) ใน 6 ขั้นตอน | Commer",
+          "position": 14,
+          "url": "https://www.youtube.com/watch?v=4y1Rd1fVqKc&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "AAUd3_4sCRU",
+          "title": "EP09 เพิ่มสินค้าแบบธรรมดา (Simple Product) ตั้งแต่เริ่มต้นจนพร้อมขายหน้าร้าน ใน 6 ขั้นตอน | Commerci",
+          "fullTitle": "EP09 เพิ่มสินค้าแบบธรรมดา (Simple Product) ตั้งแต่เริ่มต้นจนพร้อมขายหน้าร้าน ใน 6 ขั้นตอน | Commerci",
+          "position": 15,
+          "url": "https://www.youtube.com/watch?v=AAUd3_4sCRU&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "JURXKLzmOsI",
+          "title": "EP20 จัดการคลังสินค้า สต็อกหลายคลัง และเกณฑ์สต็อกหมด (Inventory Sources)",
+          "fullTitle": "EP20 จัดการคลังสินค้า สต็อกหลายคลัง และเกณฑ์สต็อกหมด (Inventory Sources) | Commercium",
+          "position": 16,
+          "url": "https://www.youtube.com/watch?v=JURXKLzmOsI&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "PtPpCId2JAY",
+          "title": "EP21 ตั้งค่าการแสดงผลสินค้าและหน้ารายละเอียดสินค้า (Product Display) ใน 5 ขั้นตอน",
+          "fullTitle": "EP21 ตั้งค่าการแสดงผลสินค้าและหน้ารายละเอียดสินค้า (Product Display) ใน 5 ขั้นตอน | Commercium",
+          "position": 17,
+          "url": "https://www.youtube.com/watch?v=PtPpCId2JAY&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "oDCiKiYA_5A",
+          "title": "EP22 นำเข้าสินค้าจาก Shopee, Lazada และ TikTok Shop (Marketplace Import) ใน 4 ขั้นตอน",
+          "fullTitle": "EP22 นำเข้าสินค้าจาก Shopee, Lazada และ TikTok Shop (Marketplace Import) ใน 4 ขั้นตอน | Commercium",
+          "position": 18,
+          "url": "https://www.youtube.com/watch?v=oDCiKiYA_5A&list=PLdSd60P9HiIA"
+        },
+        {
+          "id": "ptuOQGU1pyA",
+          "title": "EP23 นำเข้าและส่งออกข้อมูลสินค้าจำนวนมากด้วยไฟล์ CSV (Data Transfer) ใน 4 ขั้นตอน",
+          "fullTitle": "EP23 นำเข้าและส่งออกข้อมูลสินค้าจำนวนมากด้วยไฟล์ CSV (Data Transfer) ใน 4 ขั้นตอน | Commercium",
+          "position": 19,
+          "url": "https://www.youtube.com/watch?v=ptuOQGU1pyA&list=PLdSd60P9HiIA"
+        }
+      ]
+    },
+    {
+      "id": "PLViQYSZhcAYY",
+      "order": 3,
+      "slug": "admin-orders-shipping",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "3. ออเดอร์ การจัดส่ง และการคืนสินค้า",
+      "title": "คู่มือหลังบ้าน Commercium — ออเดอร์ การจัดส่ง และการคืนสินค้า",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับการจัดการออเดอร์ การจัดส่ง และการคืนสินค้า ครอบคลุมการตรวจสอบคำสั่งซื้อ การออกใบแจ้งหนี้และการพิมพ์เอกสาร PDF การสร้างรายการจัดส่งและติดตามพัสดุ การคืนเงินและประวัติธุรกรรม การจัดการตารางการจอง และระบบคำขอคืนสินค้าและเปลี่ยนสินค้า (RMA)",
+      "url": "https://www.youtube.com/playlist?list=PLViQYSZhcAYY",
+      "videoCount": 8,
+      "coverVideoId": "4moIQIJZf5s",
+      "videos": [
+        {
+          "id": "4moIQIJZf5s",
+          "title": "จัดการคำสั่งซื้อ ออกใบแจ้งหนี้ และจัดส่งพร้อมตัดสต็อกอัตโนมัติในหลังบ้านเดียว",
+          "fullTitle": "จัดการคำสั่งซื้อ ออกใบแจ้งหนี้ และจัดส่งพร้อมตัดสต็อกอัตโนมัติในหลังบ้านเดียว | Commercium",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=4moIQIJZf5s&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "8oAHHP5rz1Q",
+          "title": "EP25 ตรวจสอบรายละเอียดคำสั่งซื้อ สั่งซื้อซ้ำ และยกเลิกออเดอร์",
+          "fullTitle": "EP25 ตรวจสอบรายละเอียดคำสั่งซื้อ สั่งซื้อซ้ำ และยกเลิกออเดอร์ | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=8oAHHP5rz1Q&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "OtjWur8SCNE",
+          "title": "EP26 จัดการใบแจ้งหนี้ พิมพ์เอกสาร PDF และตั้งค่าเลขที่บิล (Invoices)",
+          "fullTitle": "EP26 จัดการใบแจ้งหนี้ พิมพ์เอกสาร PDF และตั้งค่าเลขที่บิล (Invoices) | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=OtjWur8SCNE&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "-1oRGrjmcj8",
+          "title": "EP27 สร้างรายการจัดส่ง ระบุเลขพัสดุ และติดตามสถานะจัดส่ง (Shipments)",
+          "fullTitle": "EP27 สร้างรายการจัดส่ง ระบุเลขพัสดุ และติดตามสถานะจัดส่ง (Shipments) | Commercium",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=-1oRGrjmcj8&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "pLtR6tUn_D4",
+          "title": "EP28 ทำรายการคืนเงิน (Refunds) และตรวจสอบประวัติธุรกรรมการชำระเงิน ใน 4 ขั้นตอน",
+          "fullTitle": "EP28 ทำรายการคืนเงิน (Refunds) และตรวจสอบประวัติธุรกรรมการชำระเงิน ใน 4 ขั้นตอน | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=pLtR6tUn_D4&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "p_az5ehtJYY",
+          "title": "EP29 จัดการตารางการจองและนัดหมายจากลูกค้า (Sales Bookings)",
+          "fullTitle": "EP29 จัดการตารางการจองและนัดหมายจากลูกค้า (Sales Bookings) | Commercium",
+          "position": 5,
+          "url": "https://www.youtube.com/watch?v=p_az5ehtJYY&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "GdCcQVzhzIs",
+          "title": "EP30 จัดการคำขอคืนสินค้าและเปลี่ยนสินค้าจากลูกค้า (RMA Requests) ใน 4 ขั้นตอน",
+          "fullTitle": "EP30 จัดการคำขอคืนสินค้าและเปลี่ยนสินค้าจากลูกค้า (RMA Requests) ใน 4 ขั้นตอน | Commercium",
+          "position": 6,
+          "url": "https://www.youtube.com/watch?v=GdCcQVzhzIs&list=PLViQYSZhcAYY"
+        },
+        {
+          "id": "4o5w292uOEw",
+          "title": "EP31 ตั้งค่ากฎ เหตุผล และสถานะการคืนสินค้า (RMA Rules, Reasons & Statuses) ใน 4 ขั้นตอน",
+          "fullTitle": "EP31 ตั้งค่ากฎ เหตุผล และสถานะการคืนสินค้า (RMA Rules, Reasons & Statuses) ใน 4 ขั้นตอน | Commercium",
+          "position": 7,
+          "url": "https://www.youtube.com/watch?v=4o5w292uOEw&list=PLViQYSZhcAYY"
+        }
+      ]
+    },
+    {
+      "id": "PLUhqNoLmLXE8",
+      "order": 4,
+      "slug": "admin-payment-shipping-tax",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "4. การชำระเงิน การจัดส่ง และภาษี",
+      "title": "คู่มือหลังบ้าน Commercium — การชำระเงิน การจัดส่ง และภาษี",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับการตั้งค่าการชำระเงิน การจัดส่ง และภาษี ครอบคลุมการชำระเงินในไทย พร้อมเพย์ QR โอนเงินผ่านธนาคาร เก็บเงินปลายทาง ช่องทางชำระเงินออนไลน์ การจัดส่งพื้นฐาน อัตราค่าส่งไปรษณีย์ไทยตามน้ำหนักและโซน รวมถึงการตั้งค่าภาษีมูลค่าเพิ่มและอัตราภาษี",
+      "url": "https://www.youtube.com/playlist?list=PLUhqNoLmLXE8",
+      "videoCount": 5,
+      "coverVideoId": "6N2S2J6YGqU",
+      "videos": [
+        {
+          "id": "6N2S2J6YGqU",
+          "title": "EP32 ตั้งค่าการชำระเงินในไทย พร้อมเพย์ QR โอนเงินผ่านธนาคาร และ COD",
+          "fullTitle": "EP32 ตั้งค่าการชำระเงินในไทย พร้อมเพย์ QR โอนเงินผ่านธนาคาร และ COD | Commercium",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=6N2S2J6YGqU&list=PLUhqNoLmLXE8"
+        },
+        {
+          "id": "MGiR04mCeTY",
+          "title": "EP33 ตั้งค่าช่องทางชำระเงินออนไลน์ผ่านบัตรและ Payment Gateway",
+          "fullTitle": "EP33 ตั้งค่าช่องทางชำระเงินออนไลน์ผ่านบัตรและ Payment Gateway | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=MGiR04mCeTY&list=PLUhqNoLmLXE8"
+        },
+        {
+          "id": "IQMUWGHr_kU",
+          "title": "EP34 ตั้งค่าการจัดส่งพื้นฐาน ส่งฟรี และค่าส่งอัตราคงที่ (Free & Flat Rate) ใน 5 ขั้นตอน",
+          "fullTitle": "EP34 ตั้งค่าการจัดส่งพื้นฐาน ส่งฟรี และค่าส่งอัตราคงที่ (Free & Flat Rate) ใน 5 ขั้นตอน | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=IQMUWGHr_kU&list=PLUhqNoLmLXE8"
+        },
+        {
+          "id": "N9iTaEWVDlc",
+          "title": "EP35 ตั้งค่าอัตราค่าส่งไปรษณีย์ไทยตามน้ำหนักและโซน (Thailand Post Shipping) ใน 6 ขั้นตอน | Commerciu",
+          "fullTitle": "EP35 ตั้งค่าอัตราค่าส่งไปรษณีย์ไทยตามน้ำหนักและโซน (Thailand Post Shipping) ใน 6 ขั้นตอน | Commerciu",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=N9iTaEWVDlc&list=PLUhqNoLmLXE8"
+        },
+        {
+          "id": "geSZqAvmLgc",
+          "title": "EP36 ตั้งค่าภาษีมูลค่าเพิ่ม หมวดหมู่ภาษี และอัตราภาษี VAT 7%",
+          "fullTitle": "EP36 ตั้งค่าภาษีมูลค่าเพิ่ม หมวดหมู่ภาษี และอัตราภาษี VAT 7% | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=geSZqAvmLgc&list=PLUhqNoLmLXE8"
+        }
+      ]
+    },
+    {
+      "id": "PLGXSwX5yDQak",
+      "order": 5,
+      "slug": "admin-customers-marketing-seo",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "5. ลูกค้า การตลาด และ SEO",
+      "title": "คู่มือหลังบ้าน Commercium — ลูกค้า การตลาด และ SEO",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับการจัดการลูกค้า การตลาด และ SEO ครอบคลุมข้อมูลลูกค้าและกลุ่มลูกค้า การจัดการรีวิวสินค้า นโยบายข้อมูลส่วนบุคคลและคุกกี้ (PDPA) โปรโมชันหมวดสินค้าและตะกร้าสินค้า อีเมลการตลาด คำค้นหาและคำพ้องความหมาย รวมถึง URL Rewrites และ Sitemap",
+      "url": "https://www.youtube.com/playlist?list=PLGXSwX5yDQak",
+      "videoCount": 8,
+      "coverVideoId": "2ObqnAmYsRw",
+      "videos": [
+        {
+          "id": "2ObqnAmYsRw",
+          "title": "คู่มือการตลาด Commercium: ตั้งค่าลดราคาสินค้าทั้งหมวดอัตโนมัติ (Catalog Rules) ใน 10 ขั้นตอน",
+          "fullTitle": "คู่มือการตลาด Commercium: ตั้งค่าลดราคาสินค้าทั้งหมวดอัตโนมัติ (Catalog Rules) ใน 10 ขั้นตอน",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=2ObqnAmYsRw&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "a-jvV3JV_Bs",
+          "title": "คู่มือการตลาด Commercium: ตั้งค่าโปรโมชันตะกร้าสินค้าและโค้ดส่วนลด (Cart Rules) ใน 10 ขั้นตอน",
+          "fullTitle": "คู่มือการตลาด Commercium: ตั้งค่าโปรโมชันตะกร้าสินค้าและโค้ดส่วนลด (Cart Rules) ใน 10 ขั้นตอน",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=a-jvV3JV_Bs&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "Ozq_CvhlI5A",
+          "title": "EP37 จัดการข้อมูลลูกค้า ที่อยู่ และแบ่งกลุ่มลูกค้า (Customers & Groups) ใน 4 ขั้นตอน",
+          "fullTitle": "EP37 จัดการข้อมูลลูกค้า ที่อยู่ และแบ่งกลุ่มลูกค้า (Customers & Groups) ใน 4 ขั้นตอน | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=Ozq_CvhlI5A&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "tjW5EIQzdnM",
+          "title": "EP38 จัดการรีวิวสินค้าจากลูกค้า อนุมัติ และควบคุมการแสดงผล (Product Reviews) ใน 4 ขั้นตอน | Commerci",
+          "fullTitle": "EP38 จัดการรีวิวสินค้าจากลูกค้า อนุมัติ และควบคุมการแสดงผล (Product Reviews) ใน 4 ขั้นตอน | Commerci",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=tjW5EIQzdnM&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "H0zjA9G93n4",
+          "title": "EP39 จัดการคำขอข้อมูลส่วนบุคคลและนโยบายคุกกี้ (PDPA / GDPR) ใน 4 ขั้นตอน",
+          "fullTitle": "EP39 จัดการคำขอข้อมูลส่วนบุคคลและนโยบายคุกกี้ (PDPA / GDPR) ใน 4 ขั้นตอน | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=H0zjA9G93n4&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "ZFWeCfQ5ft8",
+          "title": "EP42 ทำอีเมลการตลาด เทมเพลต แคมเปญ อีเวนต์ และผู้ติดตามข่าวสาร",
+          "fullTitle": "EP42 ทำอีเมลการตลาด เทมเพลต แคมเปญ อีเวนต์ และผู้ติดตามข่าวสาร | Commercium",
+          "position": 5,
+          "url": "https://www.youtube.com/watch?v=ZFWeCfQ5ft8&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "OD2auGOX3ww",
+          "title": "EP43 จัดการคำค้นหาและคำพ้องความหมายเพื่อเพิ่มยอดค้นหาสินค้า (Search Terms & Synonyms) ใน 4 ขั้นตอน |",
+          "fullTitle": "EP43 จัดการคำค้นหาและคำพ้องความหมายเพื่อเพิ่มยอดค้นหาสินค้า (Search Terms & Synonyms) ใน 4 ขั้นตอน |",
+          "position": 6,
+          "url": "https://www.youtube.com/watch?v=OD2auGOX3ww&list=PLGXSwX5yDQak"
+        },
+        {
+          "id": "S6DqkHgI_lM",
+          "title": "EP44 ตั้งค่า URL Rewrites และสร้าง Sitemap อัตโนมัติสำหรับ SEO ใน 4 ขั้นตอน",
+          "fullTitle": "EP44 ตั้งค่า URL Rewrites และสร้าง Sitemap อัตโนมัติสำหรับ SEO ใน 4 ขั้นตอน | Commercium",
+          "position": 7,
+          "url": "https://www.youtube.com/watch?v=S6DqkHgI_lM&list=PLGXSwX5yDQak"
+        }
+      ]
+    },
+    {
+      "id": "PLNvIcm3Y8pjY",
+      "order": 6,
+      "slug": "admin-theme-cms",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "6. ตกแต่งหน้าร้าน ธีม และเนื้อหา CMS",
+      "title": "คู่มือหลังบ้าน Commercium — ตกแต่งหน้าร้าน ธีม และเนื้อหา CMS",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับการตกแต่งหน้าร้าน ธีม และเนื้อหา CMS ครอบคลุมการปรับแต่งส่วนประกอบหน้าแรกและสไลด์แบนเนอร์ การสร้างหน้าเนื้อหา CMS การตั้งค่าแถบประกาศและ Footer การเลือกเปลี่ยนธีมหน้าร้าน และการใช้งานผู้ช่วย AI สำหรับเนื้อหาสินค้า",
+      "url": "https://www.youtube.com/playlist?list=PLNvIcm3Y8pjY",
+      "videoCount": 5,
+      "coverVideoId": "BxSWFscJHBU",
+      "videos": [
+        {
+          "id": "BxSWFscJHBU",
+          "title": "EP45 ตกแต่งส่วนประกอบหน้าแรก สไลด์แบนเนอร์ และหมวดหมู่แนะนำ (Home Sections) ใน 4 ขั้นตอน | Commerciu",
+          "fullTitle": "EP45 ตกแต่งส่วนประกอบหน้าแรก สไลด์แบนเนอร์ และหมวดหมู่แนะนำ (Home Sections) ใน 4 ขั้นตอน | Commerciu",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=BxSWFscJHBU&list=PLNvIcm3Y8pjY"
+        },
+        {
+          "id": "EAxgXto_UEI",
+          "title": "EP46 สร้างและแก้ไขหน้าเนื้อหา CMS เกี่ยวกับเรา ติดต่อเรา และนโยบายร้านค้า ใน 4 ขั้นตอน",
+          "fullTitle": "EP46 สร้างและแก้ไขหน้าเนื้อหา CMS เกี่ยวกับเรา ติดต่อเรา และนโยบายร้านค้า ใน 4 ขั้นตอน | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=EAxgXto_UEI&list=PLNvIcm3Y8pjY"
+        },
+        {
+          "id": "DcLVbLDPCPk",
+          "title": "EP47 ตั้งค่าแถบประกาศด้านบน Footer และสคริปต์ CSS/JS เสริม",
+          "fullTitle": "EP47 ตั้งค่าแถบประกาศด้านบน Footer และสคริปต์ CSS/JS เสริม | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=DcLVbLDPCPk&list=PLNvIcm3Y8pjY"
+        },
+        {
+          "id": "4jar1-3sj-Y",
+          "title": "EP48 เลือกเปลี่ยนธีมและปรับแต่งหน้าร้านสำหรับธุรกิจสมัครสมาชิก",
+          "fullTitle": "EP48 เลือกเปลี่ยนธีมและปรับแต่งหน้าร้านสำหรับธุรกิจสมัครสมาชิก | Commercium",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=4jar1-3sj-Y&list=PLNvIcm3Y8pjY"
+        },
+        {
+          "id": "l9VuHel4k5Y",
+          "title": "EP49 ใช้ผู้ช่วย Magic AI เขียนคำอธิบายสินค้าและสร้างภาพประกอบอัตโนมัติ",
+          "fullTitle": "EP49 ใช้ผู้ช่วย Magic AI เขียนคำอธิบายสินค้าและสร้างภาพประกอบอัตโนมัติ | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=l9VuHel4k5Y&list=PLNvIcm3Y8pjY"
+        }
+      ]
+    },
+    {
+      "id": "PLOgTipOWiI-A",
+      "order": 7,
+      "slug": "admin-reports-users-settings",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "7. รายงาน สิทธิ์ผู้ใช้งาน และตั้งค่าระบบ",
+      "title": "คู่มือหลังบ้าน Commercium — รายงาน สิทธิ์ผู้ใช้งาน และตั้งค่าระบบ",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับรายงาน สิทธิ์ผู้ใช้งาน และการตั้งค่าระบบ ครอบคลุมรายงานวิเคราะห์ยอดขาย ลูกค้า และสินค้า การกำหนดสิทธิ์พนักงาน การตั้งค่าหลายภาษาและหลายสกุลเงิน การตั้งค่าอีเมลแจ้งเตือน SMTP ความปลอดภัย และการจัดการแคชและ API Tokens",
+      "url": "https://www.youtube.com/playlist?list=PLOgTipOWiI-A",
+      "videoCount": 5,
+      "coverVideoId": "PbcyML7B7RY",
+      "videos": [
+        {
+          "id": "PbcyML7B7RY",
+          "title": "EP50 อ่านและส่งออกรายงานวิเคราะห์ ยอดขาย ลูกค้า และสินค้า",
+          "fullTitle": "EP50 อ่านและส่งออกรายงานวิเคราะห์ ยอดขาย ลูกค้า และสินค้า | Commercium",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=PbcyML7B7RY&list=PLOgTipOWiI-A"
+        },
+        {
+          "id": "BGnKLMZGqQo",
+          "title": "EP51 เพิ่มพนักงานและกำหนดสิทธิ์การเข้าถึงเมนูหลังบ้าน (Users & Roles)",
+          "fullTitle": "EP51 เพิ่มพนักงานและกำหนดสิทธิ์การเข้าถึงเมนูหลังบ้าน (Users & Roles) | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=BGnKLMZGqQo&list=PLOgTipOWiI-A"
+        },
+        {
+          "id": "2o6bk8d9XkY",
+          "title": "EP52 ตั้งค่าหลายภาษา หลายสกุลเงิน และอัตราแลกเปลี่ยนอัตโนมัติ ใน 4 ขั้นตอน",
+          "fullTitle": "EP52 ตั้งค่าหลายภาษา หลายสกุลเงิน และอัตราแลกเปลี่ยนอัตโนมัติ ใน 4 ขั้นตอน | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=2o6bk8d9XkY&list=PLOgTipOWiI-A"
+        },
+        {
+          "id": "yeqSQ4_ONRs",
+          "title": "EP53 ตั้งค่าอีเมลแจ้งเตือน การสมัครสมาชิกลูกค้า และ Captcha",
+          "fullTitle": "EP53 ตั้งค่าอีเมลแจ้งเตือน การสมัครสมาชิกลูกค้า และ Captcha | Commercium",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=yeqSQ4_ONRs&list=PLOgTipOWiI-A"
+        },
+        {
+          "id": "wThYBboYpbQ",
+          "title": "EP54 ตรวจสอบสุขภาพระบบ จัดการ API Tokens และความปลอดภัย API",
+          "fullTitle": "EP54 ตรวจสอบสุขภาพระบบ จัดการ API Tokens และความปลอดภัย API | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=wThYBboYpbQ&list=PLOgTipOWiI-A"
+        }
+      ]
+    },
+    {
+      "id": "PLTbs_xwZT_fs",
+      "order": 8,
+      "slug": "admin-pos-b2b",
+      "group": "admin",
+      "groupLabel": "หลังบ้านร้านค้า",
+      "shortTitle": "8. ระบบเสริมขายหน้าร้าน POS และขายส่ง B2B",
+      "title": "คู่มือหลังบ้าน Commercium — ระบบเสริมขายหน้าร้าน POS และขายส่ง B2B",
+      "description": "รวมวิดีโอคู่มือการใช้งานระบบหลังบ้านร้านค้าออนไลน์ Commercium สำหรับระบบเสริมขายหน้าร้าน POS และขายส่ง B2B ครอบคลุมการตั้งค่าสาขาหน้าร้านและพนักงานแคชเชียร์ แม่แบบใบเสร็จและบาร์โค้ด รายงานกะและยอดขาย POS รวมถึงบัญชีบริษัทลูกค้าขายส่ง แคตตาล็อกราคาขายส่ง วงเงินเครดิต ใบขอเสนอราคา (RFQ) และใบสั่งซื้อองค์กร",
+      "url": "https://www.youtube.com/playlist?list=PLTbs_xwZT_fs",
+      "videoCount": 6,
+      "coverVideoId": "xe1ReKBCJJ0",
+      "videos": [
+        {
+          "id": "xe1ReKBCJJ0",
+          "title": "EP55 ตั้งค่าสาขาหน้าร้านและพนักงานแคชเชียร์ (POS Outlets & Cashiers)",
+          "fullTitle": "EP55 ตั้งค่าสาขาหน้าร้านและพนักงานแคชเชียร์ (POS Outlets & Cashiers) | Commercium",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=xe1ReKBCJJ0&list=PLTbs_xwZT_fs"
+        },
+        {
+          "id": "Jx3UXZsMfRQ",
+          "title": "EP56 ออกแบบใบเสร็จ พิมพ์บาร์โค้ดสินค้า และคำขอเบิกสต็อก POS",
+          "fullTitle": "EP56 ออกแบบใบเสร็จ พิมพ์บาร์โค้ดสินค้า และคำขอเบิกสต็อก POS | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=Jx3UXZsMfRQ&list=PLTbs_xwZT_fs"
+        },
+        {
+          "id": "SN0CyoQltf4",
+          "title": "EP57 ตรวจสอบประวัติขายหน้าร้าน รายงานกะลิ้นชักเงิน และยอดขาย POS",
+          "fullTitle": "EP57 ตรวจสอบประวัติขายหน้าร้าน รายงานกะลิ้นชักเงิน และยอดขาย POS | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=SN0CyoQltf4&list=PLTbs_xwZT_fs"
+        },
+        {
+          "id": "cuUeX03fRcA",
+          "title": "EP58 จัดการบัญชีบริษัทลูกค้าขายส่งและคุณลักษณะองค์กร (B2B)",
+          "fullTitle": "EP58 จัดการบัญชีบริษัทลูกค้าขายส่งและคุณลักษณะองค์กร (B2B) | Commercium",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=cuUeX03fRcA&list=PLTbs_xwZT_fs"
+        },
+        {
+          "id": "IE77cI7rBYg",
+          "title": "EP59 ตั้งค่าแคตตาล็อกราคาขายส่งเฉพาะบริษัทและวงเงินเครดิต B2B",
+          "fullTitle": "EP59 ตั้งค่าแคตตาล็อกราคาขายส่งเฉพาะบริษัทและวงเงินเครดิต B2B | Commercium",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=IE77cI7rBYg&list=PLTbs_xwZT_fs"
+        },
+        {
+          "id": "NS7gk93-iw4",
+          "title": "EP60 จัดการใบขอเสนอราคา (RFQ) และใบสั่งซื้อองค์กร (B2B Quotes & PO)",
+          "fullTitle": "EP60 จัดการใบขอเสนอราคา (RFQ) และใบสั่งซื้อองค์กร (B2B Quotes & PO) | Commercium",
+          "position": 5,
+          "url": "https://www.youtube.com/watch?v=NS7gk93-iw4&list=PLTbs_xwZT_fs"
+        }
+      ]
+    },
+    {
+      "id": "PLAdo3j7XbYtw",
+      "order": 9,
+      "slug": "storefront-b2c",
+      "group": "storefront",
+      "groupLabel": "หน้าร้านลูกค้า",
+      "shortTitle": "9. คู่มือหน้าร้าน — ลูกค้าทั่วไป (B2C)",
+      "title": "คู่มือหน้าร้าน Commercium — สำหรับลูกค้าทั่วไป (B2C)",
+      "description": "รวมคู่มือการใช้งานหน้าร้านออนไลน์ระบบ Commercium สำหรับลูกค้าทั่วไป (B2C) และสำหรับเจ้าของร้านเพื่อทำความเข้าใจประสบการณ์การใช้งานของลูกค้าครบทุกขั้นตอน ตั้งแต่การค้นหาและเปรียบเทียบสินค้า การสมัครสมาชิกและจัดการบัญชี การสั่งซื้อและชำระเงิน การติดตามสถานะจัดส่ง จนถึงการรีวิวสินค้าและแจ้งขอคืนสินค้า",
+      "url": "https://www.youtube.com/playlist?list=PLAdo3j7XbYtw",
+      "videoCount": 5,
+      "coverVideoId": "RzZbHxafXhs",
+      "videos": [
+        {
+          "id": "RzZbHxafXhs",
+          "title": "EP61 ค้นหา เลือกดูสินค้า เปรียบเทียบ และเพิ่มลงตะกร้า (คู่มือหน้าร้าน B2C)",
+          "fullTitle": "EP61 ค้นหา เลือกดูสินค้า เปรียบเทียบ และเพิ่มลงตะกร้า (คู่มือหน้าร้าน B2C) | Commercium",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=RzZbHxafXhs&list=PLAdo3j7XbYtw"
+        },
+        {
+          "id": "RWlmBsQVygI",
+          "title": "EP62 สมัครสมาชิก สั่งซื้อ ชำระเงิน และติดตามสถานะออเดอร์ (คู่มือหน้าร้าน B2C)",
+          "fullTitle": "EP62 สมัครสมาชิก สั่งซื้อ ชำระเงิน และติดตามสถานะออเดอร์ (คู่มือหน้าร้าน B2C) | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=RWlmBsQVygI&list=PLAdo3j7XbYtw"
+        },
+        {
+          "id": "-C__ZlLaAWw",
+          "title": "EP65 จัดการข้อมูลบัญชีส่วนตัว สมุดที่อยู่จัดส่ง และการตั้งค่าบัญชี (คู่มือหน้าร้าน B2C)",
+          "fullTitle": "EP65 จัดการข้อมูลบัญชีส่วนตัว สมุดที่อยู่จัดส่ง และการตั้งค่าบัญชี (คู่มือหน้าร้าน B2C) | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=-C__ZlLaAWw&list=PLAdo3j7XbYtw"
+        },
+        {
+          "id": "gCjRysbJsXM",
+          "title": "EP66 เขียนรีวิวสินค้า จัดการรายการโปรด และเปรียบเทียบสินค้าก่อนซื้อ (คู่มือหน้าร้าน B2C) | Commerciu",
+          "fullTitle": "EP66 เขียนรีวิวสินค้า จัดการรายการโปรด และเปรียบเทียบสินค้าก่อนซื้อ (คู่มือหน้าร้าน B2C) | Commerciu",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=gCjRysbJsXM&list=PLAdo3j7XbYtw"
+        },
+        {
+          "id": "gkVxFOgCU1Q",
+          "title": "EP67 แจ้งขอคืนสินค้าหรือเปลี่ยนสินค้า (RMA) และจัดการคำขอข้อมูลส่วนบุคคล (คู่มือหน้าร้าน B2C) | Comm",
+          "fullTitle": "EP67 แจ้งขอคืนสินค้าหรือเปลี่ยนสินค้า (RMA) และจัดการคำขอข้อมูลส่วนบุคคล (คู่มือหน้าร้าน B2C) | Comm",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=gkVxFOgCU1Q&list=PLAdo3j7XbYtw"
+        }
+      ]
+    },
+    {
+      "id": "PLXGbPBot3ye4",
+      "order": 10,
+      "slug": "storefront-b2b",
+      "group": "storefront",
+      "groupLabel": "หน้าร้านลูกค้า",
+      "shortTitle": "10. คู่มือหน้าร้าน — ลูกค้าองค์กรและขายส่ง (B2B)",
+      "title": "คู่มือหน้าร้าน Commercium — สำหรับลูกค้าองค์กรและขายส่ง (B2B)",
+      "description": "รวมคู่มือการใช้งานหน้าร้านออนไลน์ระบบ Commercium สำหรับลูกค้าองค์กรและขายส่ง (B2B) และสำหรับเจ้าของร้านเพื่อทำความเข้าใจระบบขายส่งครบวงจร ตั้งแต่การสมัครบัญชีบริษัท การจัดการผู้ใช้และสิทธิ์ภายในองค์กร การดูแคตตาล็อกราคาเฉพาะบริษัท การขอใบเสนอราคา (RFQ) การใช้งานวงเงินเครดิต จนถึงการออกและติดตามใบสั่งซื้อองค์กร (Purchase Orders)",
+      "url": "https://www.youtube.com/playlist?list=PLXGbPBot3ye4",
+      "videoCount": 5,
+      "coverVideoId": "DGquGK5W3Xk",
+      "videos": [
+        {
+          "id": "DGquGK5W3Xk",
+          "title": "EP63 เข้าสู่ระบบลูกค้าองค์กร จัดการบัญชีบริษัท และดูแคตตาล็อกราคาขายส่ง (คู่มือหน้าร้าน B2B) | Comme",
+          "fullTitle": "EP63 เข้าสู่ระบบลูกค้าองค์กร จัดการบัญชีบริษัท และดูแคตตาล็อกราคาขายส่ง (คู่มือหน้าร้าน B2B) | Comme",
+          "position": 0,
+          "url": "https://www.youtube.com/watch?v=DGquGK5W3Xk&list=PLXGbPBot3ye4"
+        },
+        {
+          "id": "JwyuCWFOenw",
+          "title": "EP64 ขอใบเสนอราคา (RFQ) ใช้วงเงินเครดิต และติดตามใบสั่งซื้อองค์กร (คู่มือหน้าร้าน B2B)",
+          "fullTitle": "EP64 ขอใบเสนอราคา (RFQ) ใช้วงเงินเครดิต และติดตามใบสั่งซื้อองค์กร (คู่มือหน้าร้าน B2B) | Commercium",
+          "position": 1,
+          "url": "https://www.youtube.com/watch?v=JwyuCWFOenw&list=PLXGbPBot3ye4"
+        },
+        {
+          "id": "5B1qSMea970",
+          "title": "EP68 เพิ่มพนักงานจัดซื้อและกำหนดสิทธิ์อนุมัติในบัญชีบริษัท (คู่มือหน้าร้าน B2B)",
+          "fullTitle": "EP68 เพิ่มพนักงานจัดซื้อและกำหนดสิทธิ์อนุมัติในบัญชีบริษัท (คู่มือหน้าร้าน B2B) | Commercium",
+          "position": 2,
+          "url": "https://www.youtube.com/watch?v=5B1qSMea970&list=PLXGbPBot3ye4"
+        },
+        {
+          "id": "j-8Pxi6vFZg",
+          "title": "EP69 สั่งซื้อด่วนด้วยรหัสสินค้า (Quick Order) และรายการสั่งซื้อประจำ (คู่มือหน้าร้าน B2B) | Commerci",
+          "fullTitle": "EP69 สั่งซื้อด่วนด้วยรหัสสินค้า (Quick Order) และรายการสั่งซื้อประจำ (คู่มือหน้าร้าน B2B) | Commerci",
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=j-8Pxi6vFZg&list=PLXGbPBot3ye4"
+        },
+        {
+          "id": "OeC3MFrSVgQ",
+          "title": "EP70 เจรจาราคาใบเสนอราคา (RFQ) อนุมัติสั่งซื้อ และสั่งซื้อซ้ำองค์กร (คู่มือหน้าร้าน B2B) | Commerciu",
+          "fullTitle": "EP70 เจรจาราคาใบเสนอราคา (RFQ) อนุมัติสั่งซื้อ และสั่งซื้อซ้ำองค์กร (คู่มือหน้าร้าน B2B) | Commerciu",
+          "position": 4,
+          "url": "https://www.youtube.com/watch?v=OeC3MFrSVgQ&list=PLXGbPBot3ye4"
+        }
+      ]
+    }
+  ]
+}

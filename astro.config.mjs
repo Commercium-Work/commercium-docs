@@ -5,8 +5,8 @@ export default defineConfig({
   site: 'https://docs.commercium.work',
   integrations: [
     starlight({
-      title: 'คู่มือ Commercium',
-      description: 'คู่มือเรียนรู้ระบบหลังบ้านร้านค้าออนไลน์ Commercium ภาษาไทย ควบคู่กับวิดีโอสาธิตบน YouTube',
+      title: 'Commercium',
+      description: 'Commercium — premium online store websites · เว็บไซต์ร้านค้าออนไลน์ระดับพรีเมียม',
       logo: {
         src: './src/assets/logo.svg',
         alt: 'Commercium',
@@ -53,6 +53,7 @@ export default defineConfig({
       sidebar: [
         {
           label: '1. เริ่มต้นใช้งานและตั้งค่าร้าน',
+          collapsed: true,
           items: [
             { label: 'ตั้งค่าชื่อร้าน โลโก้ และข้อมูลติดต่อ', slug: 'getting-started/store-settings' },
             { label: 'เข้าสู่ระบบหลังบ้านและภาพรวมเมนู', slug: 'getting-started/admin-overview-login' },
@@ -63,6 +64,7 @@ export default defineConfig({
         },
         {
           label: '2. สินค้า แค็ตตาล็อก และสต็อก',
+          collapsed: true,
           items: [
             { label: 'เพิ่มสินค้าทั่วไป (Simple)', slug: 'products/add-product' },
             { label: 'หมวดหมู่ คุณลักษณะ และตัวกรอง', slug: 'products/categories-attributes' },
@@ -74,6 +76,7 @@ export default defineConfig({
         },
         {
           label: '3. ออเดอร์ จัดส่ง และการคืนสินค้า',
+          collapsed: true,
           items: [
             { label: 'จัดการออเดอร์ ตรวจสลิป และอินวอยซ์', slug: 'orders-and-returns/manage-orders-invoices' },
             { label: 'จัดส่ง เลขพัสดุ และเอกสารใบปะหน้า', slug: 'orders-and-returns/shipments-and-labels' },
@@ -83,6 +86,7 @@ export default defineConfig({
         },
         {
           label: '4. รับเงิน ค่าส่ง และภาษี',
+          collapsed: true,
           items: [
             { label: 'ตั้งค่า PromptPay รับชำระเงิน', slug: 'payment-shipping-tax/promptpay-setup' },
             { label: 'โอนธนาคาร COD และบัตรเครดิต', slug: 'payment-shipping-tax/bank-cod-gateway' },
@@ -93,6 +97,7 @@ export default defineConfig({
         },
         {
           label: '5. ลูกค้า การตลาด และ SEO',
+          collapsed: true,
           items: [
             { label: 'คูปองและซื้อ 1 แถม 1 (Cart Rules)', slug: 'customers-marketing-seo/coupons-and-bogo' },
             { label: 'ลดราคาทั้งหมวด (Catalog Rules)', slug: 'customers-marketing-seo/catalog-discounts' },
@@ -104,6 +109,7 @@ export default defineConfig({
         },
         {
           label: '6. ตกแต่งหน้าร้าน ธีม และ CMS',
+          collapsed: true,
           items: [
             { label: 'เปลี่ยนธีม แบนเนอร์ และหน้าแรก', slug: 'storefront-design/themes-and-banners' },
             { label: 'หน้า CMS แถบประกาศ และท้ายเว็บ', slug: 'storefront-design/cms-and-footer' },
@@ -112,6 +118,7 @@ export default defineConfig({
         },
         {
           label: '7. รายงาน สิทธิ์ผู้ใช้ และระบบ',
+          collapsed: true,
           items: [
             { label: 'แดชบอร์ด รายงาน และส่งออกไฟล์', slug: 'reports-permissions-system/reports-and-dashboard' },
             { label: 'เพิ่มพนักงาน กำหนดและถอดสิทธิ์', slug: 'reports-permissions-system/staff-and-permissions' },
@@ -121,6 +128,7 @@ export default defineConfig({
         },
         {
           label: '8. ระบบเสริม POS และ B2B',
+          collapsed: true,
           items: [
             { label: 'ขายหน้าร้าน (POS) สาขา บาร์โค้ด', slug: 'addons-pos-b2b/pos-setup-and-reports' },
             { label: 'ขายส่ง (B2B) เครดิต และ RFQ', slug: 'addons-pos-b2b/b2b-companies-quotes' },
@@ -128,6 +136,7 @@ export default defineConfig({
         },
         {
           label: '9. คู่มือหน้าร้านสำหรับลูกค้า',
+          collapsed: true,
           items: [
             { label: 'สำหรับลูกค้าทั่วไป (B2C)', slug: 'buyer-guide/b2c-shopping-guide' },
             { label: 'สำหรับลูกค้าองค์กร (B2B)', slug: 'buyer-guide/b2b-buyer-guide' },
@@ -135,6 +144,7 @@ export default defineConfig({
         },
         {
           label: '10. แก้ไขปัญหาที่พบบ่อย (FAQ)',
+          collapsed: true,
           items: [
             { label: 'ปัญหาที่พบบ่อยและวิธีแก้เบื้องต้น', slug: 'troubleshooting-faq/common-issues' },
           ],

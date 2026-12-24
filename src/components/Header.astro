@@ -21,7 +21,6 @@ const shouldRenderSearch =
   <div class="sl-hidden md:sl-flex print:hidden right-group">
     <nav class="sl-flex brand-nav" aria-label="ลิงก์ Commercium">
       <a href="https://commercium.work" target="_blank" rel="noopener noreferrer">เว็บหลัก</a>
-      <a href="https://commercium.work/portal" class="portal-link" target="_blank" rel="noopener noreferrer">พอร์ทัลลูกค้า</a>
     </nav>
     <div class="sl-flex social-icons">
       <SocialIcons />
@@ -64,22 +63,6 @@ const shouldRenderSearch =
 
   .brand-nav a:hover {
     color: var(--sl-color-text-accent);
-  }
-
-  .brand-nav .portal-link {
-    padding: 0.3rem 0.7rem;
-    border-radius: 0.25rem;
-    background: var(--sl-color-accent);
-    color: #ffffff;
-  }
-
-  .brand-nav .portal-link:hover {
-    background: var(--sl-color-accent-high);
-    color: #ffffff;
-  }
-
-  :root[data-theme='dark'] .brand-nav .portal-link {
-    color: #0f1115;
   }
 
   .social-icons::after {
