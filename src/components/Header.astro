@@ -1,8 +1,6 @@
 ---
-import config from 'virtual:starlight/user-config';
 import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
 import SiteTitle from 'virtual:starlight/components/SiteTitle';
-import SocialIcons from 'virtual:starlight/components/SocialIcons';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 ---
 
@@ -12,12 +10,6 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
       <SiteTitle />
     </div>
     <div class="cm-right sl-hidden md:sl-flex print:hidden">
-      <nav class="cm-nav" aria-label="ลิงก์ Commercium">
-        <a href="https://commercium.work" target="_blank" rel="noopener noreferrer">เว็บหลัก</a>
-      </nav>
-      <div class="cm-icons">
-        <SocialIcons />
-      </div>
       <ThemeSelect />
       <LanguageSelect />
     </div>
@@ -42,6 +34,11 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
     gap: 1.5rem;
   }
 
+  /* On docs pages (with sidebar), allow navbar to expand wider to match centered shell */
+  :global(:root[data-has-sidebar]) .cm-header-inner {
+    max-width: 96rem;
+  }
+
   .cm-left {
     display: flex;
     align-items: center;
@@ -51,36 +48,6 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
   .cm-right {
     display: flex;
     align-items: center;
-    gap: 1.25rem;
-  }
-
-  .cm-nav {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-  }
-
-  .cm-nav a {
-    font-size: 0.875rem;
-    font-weight: 500;
-    color: var(--sl-color-gray-2);
-    text-decoration: none;
-    white-space: nowrap;
-    border-bottom: 2px solid transparent;
-    padding-block: 0.25rem;
-    transition: color 0.15s ease, border-color 0.15s ease;
-  }
-
-  .cm-nav a:hover {
-    color: var(--sl-color-text-accent);
-    border-bottom-color: var(--sl-color-accent);
-  }
-
-  .cm-icons {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    padding-inline-end: 0.75rem;
-    border-inline-end: 1px solid var(--sl-color-hairline);
+    gap: 1rem;
   }
 </style>

@@ -307,4 +307,28 @@ nav.sidebar details > ul li a[aria-current='page'] {
   font-weight: 600;
 }
 
+/* Balanced left & right whitespace on large/ultrawide screens */
+@media (min-width: 96rem) {
+  :root[data-has-sidebar] {
+    --__shell-offset: calc((100vw - 96rem) / 2);
+    --sl-content-inline-start: calc(var(--__shell-offset) + var(--sl-sidebar-width));
+  }
+
+  :root[data-has-sidebar] .sidebar-pane {
+    inset-inline-start: var(--__shell-offset) !important;
+    border-inline-start: 1px solid var(--sl-color-hairline);
+  }
+
+  :root[data-has-sidebar] .right-sidebar {
+    inset-inline-end: var(--__shell-offset) !important;
+  }
+}
+
+:root[data-has-sidebar] .sidebar-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+
 

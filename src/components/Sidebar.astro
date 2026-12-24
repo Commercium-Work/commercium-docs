@@ -7,19 +7,42 @@ import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
 const { sidebar } = Astro.locals.starlightRoute;
 ---
 
-<div class="cm-sidebar-search print:hidden">
-  <Search />
-</div>
+<div class="cm-sidebar-layout">
+  <div class="cm-sidebar-top">
+    <div class="cm-sidebar-search print:hidden">
+      <Search />
+    </div>
 
-<SidebarPersister>
-  <SidebarSublist sublist={sidebar} />
-</SidebarPersister>
+    <SidebarPersister>
+      <SidebarSublist sublist={sidebar} />
+    </SidebarPersister>
+  </div>
+
+  <div class="cm-sidebar-links print:hidden">
+    <a href="https://commercium.work" target="_blank" rel="noopener noreferrer">
+      <span>เว็บหลัก Commercium</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+    <a href="https://www.youtube.com/@commercium-th" target="_blank" rel="noopener noreferrer">
+      <span>ช่อง YouTube สอนใช้งาน</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</div>
 
 <div class="md:sl-hidden">
   <MobileMenuFooter />
 </div>
 
 <style>
+  .cm-sidebar-layout {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    gap: 1.5rem;
+  }
+
   .cm-sidebar-search {
     margin-bottom: 1rem;
   }
@@ -28,5 +51,33 @@ const { sidebar } = Astro.locals.starlightRoute;
     width: 100% !important;
     max-width: 100% !important;
     justify-content: flex-start;
+  }
+
+  .cm-sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--sl-color-hairline);
+  }
+
+  .cm-sidebar-links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.45rem 0.65rem;
+    border-radius: 0.25rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .cm-sidebar-links a:hover {
+    color: var(--sl-color-text-accent);
+    background: var(--sl-color-accent-low);
+    border-color: var(--sl-color-hairline);
   }
 </style>
