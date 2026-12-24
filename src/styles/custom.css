@@ -268,3 +268,43 @@ button[data-open-modal] {
   color: #b7e2d0;
 }
 
+/* Top-center search bar on homepage */
+.hc-search-wrap {
+  max-width: 34rem;
+  margin: 0 auto 1.25rem;
+}
+
+.hc-search-wrap button[data-open-modal] {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0.65rem 1rem !important;
+  background: var(--sl-color-black) !important;
+  border: 1px solid var(--sl-color-gray-4) !important;
+}
+
+/* Clear indented sub-menu hierarchy in sidebar (no numbered prefixes) */
+nav.sidebar summary .group-label span.large {
+  font-weight: 600;
+  color: var(--sl-color-white);
+}
+
+nav.sidebar details > ul {
+  margin-inline-start: 0.55rem !important;
+  padding-inline-start: 0.9rem !important;
+  border-inline-start: 1.5px solid var(--sl-color-hairline) !important;
+}
+
+nav.sidebar details > ul li a {
+  padding-inline-start: 0.55rem !important;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+nav.sidebar details > ul li a[aria-current='page'] {
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
+

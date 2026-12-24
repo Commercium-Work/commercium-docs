@@ -1,101 +1,86 @@
 ---
 import config from 'virtual:starlight/user-config';
-
 import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
-import Search from 'virtual:starlight/components/Search';
 import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import SocialIcons from 'virtual:starlight/components/SocialIcons';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
-
-const shouldRenderSearch =
-  config.pagefind || config.components.Search !== '@astrojs/starlight/components/Search.astro';
 ---
 
-<div class="header sl-flex">
-  <div class="title-wrapper sl-flex">
-    <SiteTitle />
-  </div>
-  <div class="sl-flex print:hidden">
-    {shouldRenderSearch && <Search />}
-  </div>
-  <div class="sl-hidden md:sl-flex print:hidden right-group">
-    <nav class="sl-flex brand-nav" aria-label="ลิงก์ Commercium">
-      <a href="https://commercium.work" target="_blank" rel="noopener noreferrer">เว็บหลัก</a>
-    </nav>
-    <div class="sl-flex social-icons">
-      <SocialIcons />
+<div class="cm-header">
+  <div class="cm-header-inner">
+    <div class="cm-left">
+      <SiteTitle />
     </div>
-    <ThemeSelect />
-    <LanguageSelect />
+    <div class="cm-right sl-hidden md:sl-flex print:hidden">
+      <nav class="cm-nav" aria-label="ลิงก์ Commercium">
+        <a href="https://commercium.work" target="_blank" rel="noopener noreferrer">เว็บหลัก</a>
+      </nav>
+      <div class="cm-icons">
+        <SocialIcons />
+      </div>
+      <ThemeSelect />
+      <LanguageSelect />
+    </div>
   </div>
 </div>
 
 <style>
-  .header {
-    gap: var(--sl-nav-gap);
-    justify-content: space-between;
-    align-items: center;
+  .cm-header {
+    width: 100%;
     height: 100%;
+    display: flex;
+    align-items: center;
   }
 
-  .title-wrapper {
-    overflow: clip;
-    padding: 0.25rem;
-    margin: -0.25rem;
+  .cm-header-inner {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .cm-left {
+    display: flex;
+    align-items: center;
     min-width: 0;
   }
 
-  .right-group,
-  .social-icons,
-  .brand-nav {
-    gap: 0.85rem;
+  .cm-right {
+    display: flex;
     align-items: center;
+    gap: 1.25rem;
   }
 
-  .brand-nav a {
+  .cm-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .cm-nav a {
     font-size: 0.875rem;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--sl-color-gray-2);
     text-decoration: none;
     white-space: nowrap;
-    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    border-bottom: 2px solid transparent;
+    padding-block: 0.25rem;
+    transition: color 0.15s ease, border-color 0.15s ease;
   }
 
-  .brand-nav a:hover {
+  .cm-nav a:hover {
     color: var(--sl-color-text-accent);
+    border-bottom-color: var(--sl-color-accent);
   }
 
-  .social-icons::after {
-    content: '';
-    height: 1.5rem;
+  .cm-icons {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-inline-end: 0.75rem;
     border-inline-end: 1px solid var(--sl-color-hairline);
-  }
-
-  @media (min-width: 50rem) {
-    :global(:root[data-has-sidebar]) {
-      --__sidebar-pad: calc(2 * var(--sl-nav-pad-x));
-    }
-    :global(:root:not([data-has-toc])) {
-      --__toc-width: 0rem;
-    }
-    .header {
-      --__sidebar-width: max(0rem, var(--sl-content-inline-start, 0rem) - var(--sl-nav-pad-x));
-      --__main-column-fr: calc(
-        (
-            100% + var(--__sidebar-pad, 0rem) - var(--__toc-width, var(--sl-sidebar-width)) -
-              (2 * var(--__toc-width, var(--sl-nav-pad-x))) - var(--sl-content-inline-start, 0rem) -
-              var(--sl-content-width)
-          ) / 2
-      );
-      display: grid;
-      grid-template-columns:
-        minmax(
-          calc(var(--__sidebar-width) + max(0rem, var(--__main-column-fr) - var(--sl-nav-gap))),
-          auto
-        )
-        1fr
-        auto;
-      align-content: center;
-    }
   }
 </style>

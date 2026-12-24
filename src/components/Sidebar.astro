@@ -1,0 +1,32 @@
+---
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import Search from 'virtual:starlight/components/Search';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+
+const { sidebar } = Astro.locals.starlightRoute;
+---
+
+<div class="cm-sidebar-search print:hidden">
+  <Search />
+</div>
+
+<SidebarPersister>
+  <SidebarSublist sublist={sidebar} />
+</SidebarPersister>
+
+<div class="md:sl-hidden">
+  <MobileMenuFooter />
+</div>
+
+<style>
+  .cm-sidebar-search {
+    margin-bottom: 1rem;
+  }
+
+  .cm-sidebar-search :global(button[data-open-modal]) {
+    width: 100% !important;
+    max-width: 100% !important;
+    justify-content: flex-start;
+  }
+</style>

@@ -21,6 +21,7 @@ export default defineConfig({
       },
       components: {
         Header: './src/components/Header.astro',
+        Sidebar: './src/components/Sidebar.astro',
       },
       head: [
         {
@@ -52,7 +53,7 @@ export default defineConfig({
       },
       sidebar: [
         {
-          label: '1. เริ่มต้นใช้งานและตั้งค่าร้าน',
+          label: 'เริ่มต้นใช้งานและตั้งค่าร้าน',
           collapsed: true,
           items: [
             { label: 'ตั้งค่าชื่อร้าน โลโก้ และข้อมูลติดต่อ', slug: 'getting-started/store-settings' },
@@ -63,7 +64,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '2. สินค้า แค็ตตาล็อก และสต็อก',
+          label: 'สินค้า แค็ตตาล็อก และสต็อก',
           collapsed: true,
           items: [
             { label: 'เพิ่มสินค้าทั่วไป (Simple)', slug: 'products/add-product' },
@@ -75,7 +76,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '3. ออเดอร์ จัดส่ง และการคืนสินค้า',
+          label: 'ออเดอร์ จัดส่ง และการคืนสินค้า',
           collapsed: true,
           items: [
             { label: 'จัดการออเดอร์ ตรวจสลิป และอินวอยซ์', slug: 'orders-and-returns/manage-orders-invoices' },
@@ -85,7 +86,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '4. รับเงิน ค่าส่ง และภาษี',
+          label: 'รับเงิน ค่าส่ง และภาษี',
           collapsed: true,
           items: [
             { label: 'ตั้งค่า PromptPay รับชำระเงิน', slug: 'payment-shipping-tax/promptpay-setup' },
@@ -96,7 +97,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '5. ลูกค้า การตลาด และ SEO',
+          label: 'ลูกค้า การตลาด และ SEO',
           collapsed: true,
           items: [
             { label: 'คูปองและซื้อ 1 แถม 1 (Cart Rules)', slug: 'customers-marketing-seo/coupons-and-bogo' },
@@ -108,7 +109,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '6. ตกแต่งหน้าร้าน ธีม และ CMS',
+          label: 'ตกแต่งหน้าร้าน ธีม และ CMS',
           collapsed: true,
           items: [
             { label: 'เปลี่ยนธีม แบนเนอร์ และหน้าแรก', slug: 'storefront-design/themes-and-banners' },
@@ -117,7 +118,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '7. รายงาน สิทธิ์ผู้ใช้ และระบบ',
+          label: 'รายงาน สิทธิ์ผู้ใช้ และระบบ',
           collapsed: true,
           items: [
             { label: 'แดชบอร์ด รายงาน และส่งออกไฟล์', slug: 'reports-permissions-system/reports-and-dashboard' },
@@ -127,7 +128,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '8. ระบบเสริม POS และ B2B',
+          label: 'ระบบเสริม POS และ B2B',
           collapsed: true,
           items: [
             { label: 'ขายหน้าร้าน (POS) สาขา บาร์โค้ด', slug: 'addons-pos-b2b/pos-setup-and-reports' },
@@ -135,7 +136,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '9. คู่มือหน้าร้านสำหรับลูกค้า',
+          label: 'คู่มือหน้าร้านสำหรับลูกค้า',
           collapsed: true,
           items: [
             { label: 'สำหรับลูกค้าทั่วไป (B2C)', slug: 'buyer-guide/b2c-shopping-guide' },
@@ -143,7 +144,7 @@ export default defineConfig({
           ],
         },
         {
-          label: '10. แก้ไขปัญหาที่พบบ่อย (FAQ)',
+          label: 'แก้ไขปัญหาที่พบบ่อย (FAQ)',
           collapsed: true,
           items: [
             { label: 'ปัญหาที่พบบ่อยและวิธีแก้เบื้องต้น', slug: 'troubleshooting-faq/common-issues' },
