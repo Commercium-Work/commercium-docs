@@ -22,6 +22,7 @@ export default defineConfig({
       components: {
         Header: './src/components/Header.astro',
         Sidebar: './src/components/Sidebar.astro',
+        TableOfContents: './src/components/TableOfContents.astro',
       },
       head: [
         {
