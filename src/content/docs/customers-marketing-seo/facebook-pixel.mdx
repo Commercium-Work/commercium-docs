@@ -1,0 +1,56 @@
+---
+title: ติดตั้ง Facebook Pixel และสคริปต์วัดผล
+description: วิธีวางโค้ด Facebook Pixel หรือสคริปต์ติดตามผลในหน้าร้าน Commercium อย่างปลอดภัย
+section: customers-marketing-seo
+order: 6
+video: yt:EP47
+kb:
+  - support
+  - sales
+kb_id: doc:facebook-pixel
+kb_category: ลูกค้า การตลาด และ SEO
+questions:
+  - ติดตั้ง Facebook Pixel ยังไง
+  - ใส่ Meta Pixel ตรงไหน
+  - วางโค้ดวัดผลหน้าเว็บตรงไหน
+  - รองรับ Facebook Pixel ไหม
+keywords: facebook pixel, meta pixel, พิกเซล, สคริปต์วัดผล, ยิงแอด, custom css js
+short_answer: ไปที่ ตั้งค่าระบบ → ทั่วไป → เนื้อหา แล้วนำโค้ด Facebook Pixel (หรือสคริปต์วัดผล) ไปวางในช่องโค้ดเพิ่มเติม จากนั้นกดบันทึกและตรวจด้วย Meta Pixel Helper บนหน้าร้านจริงครับ หากต้องการตั้งค่า Event ขั้นสูงสามารถเปิด Ticket ให้ทีมงานช่วยตรวจสอบได้
+addon: ""
+---
+
+## สิ่งที่ทำได้ / ใช้ตอนไหน
+
+ใช้เมื่อร้านต้องการเชื่อม **Facebook Pixel / Meta Pixel** หรือสคริปต์ติดตามผลการเข้าชมเว็บไซต์ เพื่อนำไปใช้วัดผลโฆษณาและสร้างกลุ่มเป้าหมาย
+
+## ตำแหน่งเมนูในหลังบ้าน
+
+`ตั้งค่าระบบ` → `ทั่วไป` → `เนื้อหา`
+
+## ขั้นตอนการใช้งาน
+
+1. คัดลอกโค้ด **Meta Pixel** Base Code จากบัญชีโฆษณา Meta Events Manager ของคุณ
+2. เข้าหลังบ้านไปที่ **ตั้งค่าระบบ → ทั่วไป → เนื้อหา**
+3. เลื่อนลงมาที่ช่องสำหรับ **โค้ดเพิ่มเติม (Custom JavaScript / Script)** แล้ววางโค้ด Pixel ที่คัดลอกมา
+4. กด **บันทึกการตั้งค่า**
+5. เปิดหน้าร้านจริงในเบราว์เซอร์และตรวจสอบด้วยส่วนขยาย **Meta Pixel Helper** ว่าพบการส่งสัญญาณ `PageView` เรียบร้อยแล้ว
+
+![หน้าตั้งค่าโค้ดเพิ่มเติมและเนื้อหาส่วนหัว/ท้ายเว็บ](/images/screens/general-content.webp)
+
+## ข้อควรระวัง
+
+- ตรวจสอบว่าเปิดใช้งานแถบคุกกี้และนโยบายความเป็นส่วนตัว (PDPA/GDPR) ที่ `ตั้งค่าระบบ → ทั่วไป → GDPR` ให้สอดคล้องกับการเก็บข้อมูลผู้เข้าชม
+- อย่าแก้ไขหรือลบสคริปต์ที่มีอยู่เดิมโดยไม่สำรองข้อความเดิมเก็บไว้ก่อน
+- หากต้องการตั้งค่า Event เฉพาะ เช่น `Purchase` หรือ `AddToCart` แบบละเอียด หรือไม่มั่นใจตำแหน่งวางโค้ด สามารถเปิด **Ticket** ในพอร์ทัลให้ทีมงานช่วยดูแลได้ครับ
+
+## วิดีโอสาธิต
+
+<div class="video-box">
+  <strong>EP47:</strong> ตั้งค่าแถบประกาศด้านบน Footer และสคริปต์ CSS/JS เสริม<br />
+  <a href="https://www.youtube.com/watch?v=DcLVbLDPCPk" target="_blank" rel="noopener noreferrer">ดูวิดีโอสาธิตบน YouTube →</a>
+</div>
+
+## หน้าที่เกี่ยวข้อง
+
+- [ตั้งค่าแถบประกาศและข้อความท้ายเว็บ](/storefront-design/cms-and-footer/)
+- [จัดการข้อมูลลูกค้า รีวิว และ PDPA](/customers-marketing-seo/customers-reviews-pdpa/)

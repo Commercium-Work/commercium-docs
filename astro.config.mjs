@@ -1,0 +1,113 @@
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+
+export default defineConfig({
+  site: 'https://docs.commercium.work',
+  integrations: [
+    starlight({
+      title: 'คู่มือการใช้งาน Commercium',
+      description: 'คู่มือเรียนรู้ระบบหลังบ้านร้านค้าออนไลน์ Commercium ภาษาไทย ควบคู่กับวิดีโอสาธิตบน YouTube',
+      defaultLocale: 'root',
+      locales: {
+        root: {
+          label: 'ภาษาไทย',
+          lang: 'th',
+        },
+      },
+      social: {
+        youtube: 'https://www.youtube.com/@commercium-th',
+      },
+      sidebar: [
+        {
+          label: '1. เริ่มต้นใช้งานและตั้งค่าร้าน',
+          items: [
+            { label: 'ตั้งค่าชื่อร้าน โลโก้ และข้อมูลติดต่อ', slug: 'getting-started/store-settings' },
+            { label: 'เข้าสู่ระบบหลังบ้านและภาพรวมเมนู', slug: 'getting-started/admin-overview-login' },
+            { label: 'โปรไฟล์ เปลี่ยนรหัสผ่าน และ 2FA', slug: 'getting-started/profile-password' },
+            { label: 'ภาษาไทย ฟอนต์ พ.ศ. และ PDF ภาษาไทย', slug: 'getting-started/thai-language-fonts' },
+            { label: 'เปลี่ยนชื่อโดเมน (Domain)', slug: 'getting-started/change-domain' },
+          ],
+        },
+        {
+          label: '2. สินค้า แค็ตตาล็อก และสต็อก',
+          items: [
+            { label: 'เพิ่มสินค้าทั่วไป (Simple)', slug: 'products/add-product' },
+            { label: 'หมวดหมู่ คุณลักษณะ และตัวกรอง', slug: 'products/categories-attributes' },
+            { label: 'ประเภทสินค้าทั้งหมด', slug: 'products/product-types' },
+            { label: 'รูปภาพ วิดีโอ สินค้าแนะนำ และ SEO', slug: 'products/images-seo-upsell' },
+            { label: 'คลังสินค้า สต็อก และการแสดงผล', slug: 'products/inventory-display' },
+            { label: 'นำเข้า CSV และจากมาร์เก็ตเพลส', slug: 'products/import-csv-marketplace' },
+          ],
+        },
+        {
+          label: '3. ออเดอร์ จัดส่ง และการคืนสินค้า',
+          items: [
+            { label: 'จัดการออเดอร์ ตรวจสลิป และอินวอยซ์', slug: 'orders-and-returns/manage-orders-invoices' },
+            { label: 'จัดส่ง เลขพัสดุ และเอกสารใบปะหน้า', slug: 'orders-and-returns/shipments-and-labels' },
+            { label: 'ยกเลิก คืนเงิน และประวัติธุรกรรม', slug: 'orders-and-returns/refunds-and-transactions' },
+            { label: 'คำขอคืนและเปลี่ยนสินค้า (RMA)', slug: 'orders-and-returns/rma-returns' },
+          ],
+        },
+        {
+          label: '4. รับเงิน ค่าส่ง และภาษี',
+          items: [
+            { label: 'ตั้งค่า PromptPay รับชำระเงิน', slug: 'payment-shipping-tax/promptpay-setup' },
+            { label: 'โอนธนาคาร COD และบัตรเครดิต', slug: 'payment-shipping-tax/bank-cod-gateway' },
+            { label: 'ส่งฟรีและค่าส่งราคาเดียว', slug: 'payment-shipping-tax/shipping-rates' },
+            { label: 'ไปรษณีย์ไทย และ Kerry / Flash', slug: 'payment-shipping-tax/thailand-post-and-couriers' },
+            { label: 'ตั้งค่าภาษีมูลค่าเพิ่ม (VAT 7%)', slug: 'payment-shipping-tax/vat-tax' },
+          ],
+        },
+        {
+          label: '5. ลูกค้า การตลาด และ SEO',
+          items: [
+            { label: 'คูปองและซื้อ 1 แถม 1 (Cart Rules)', slug: 'customers-marketing-seo/coupons-and-bogo' },
+            { label: 'ลดราคาทั้งหมวด (Catalog Rules)', slug: 'customers-marketing-seo/catalog-discounts' },
+            { label: 'ข้อมูลลูกค้า รีวิว และ PDPA', slug: 'customers-marketing-seo/customers-reviews-pdpa' },
+            { label: 'อีเมลการตลาดและแคมเปญ', slug: 'customers-marketing-seo/email-marketing' },
+            { label: 'การค้นหา Redirect และ Sitemap', slug: 'customers-marketing-seo/search-seo-sitemap' },
+            { label: 'ติดตั้ง Facebook Pixel', slug: 'customers-marketing-seo/facebook-pixel' },
+          ],
+        },
+        {
+          label: '6. ตกแต่งหน้าร้าน ธีม และ CMS',
+          items: [
+            { label: 'เปลี่ยนธีม แบนเนอร์ และหน้าแรก', slug: 'storefront-design/themes-and-banners' },
+            { label: 'หน้า CMS แถบประกาศ และท้ายเว็บ', slug: 'storefront-design/cms-and-footer' },
+            { label: 'ใช้ Magic AI ช่วยเขียนสินค้า', slug: 'storefront-design/magic-ai' },
+          ],
+        },
+        {
+          label: '7. รายงาน สิทธิ์ผู้ใช้ และระบบ',
+          items: [
+            { label: 'แดชบอร์ด รายงาน และส่งออกไฟล์', slug: 'reports-permissions-system/reports-and-dashboard' },
+            { label: 'เพิ่มพนักงาน กำหนดและถอดสิทธิ์', slug: 'reports-permissions-system/staff-and-permissions' },
+            { label: 'หลายภาษาและหลายสกุลเงิน', slug: 'reports-permissions-system/languages-currencies' },
+            { label: 'อีเมลแจ้งเตือน Captcha และ API', slug: 'reports-permissions-system/email-captcha-api' },
+          ],
+        },
+        {
+          label: '8. ระบบเสริม POS และ B2B',
+          items: [
+            { label: 'ขายหน้าร้าน (POS) สาขา บาร์โค้ด', slug: 'addons-pos-b2b/pos-setup-and-reports' },
+            { label: 'ขายส่ง (B2B) เครดิต และ RFQ', slug: 'addons-pos-b2b/b2b-companies-quotes' },
+          ],
+        },
+        {
+          label: '9. คู่มือหน้าร้านสำหรับลูกค้า',
+          items: [
+            { label: 'สำหรับลูกค้าทั่วไป (B2C)', slug: 'buyer-guide/b2c-shopping-guide' },
+            { label: 'สำหรับลูกค้าองค์กร (B2B)', slug: 'buyer-guide/b2b-buyer-guide' },
+          ],
+        },
+        {
+          label: '10. แก้ไขปัญหาที่พบบ่อย (FAQ)',
+          items: [
+            { label: 'ปัญหาที่พบบ่อยและวิธีแก้เบื้องต้น', slug: 'troubleshooting-faq/common-issues' },
+          ],
+        },
+      ],
+      customCss: ['./src/styles/custom.css'],
+    }),
+  ],
+});
