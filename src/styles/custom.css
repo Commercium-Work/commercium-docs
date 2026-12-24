@@ -8,6 +8,13 @@
   --sl-font: 'IBM Plex Sans Thai', 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
   --sl-font-heading: 'Prompt', 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
 
+  /* Calibrated Thai typography scale (Prompt renders taller/wider than Latin fonts) */
+  --sl-text-base: 0.95rem;
+  --sl-text-h1: clamp(1.65rem, 2.6vw, 2.1rem);
+  --sl-text-h2: 1.35rem;
+  --sl-text-h3: 1.125rem;
+  --sl-text-h4: 1rem;
+
   /* Dark theme: Ink + Brass Light + Paper */
   --sl-color-white: #f6f4ef;
   --sl-color-gray-1: #efebe2;
@@ -140,6 +147,27 @@ button[data-open-modal] {
   color: var(--sl-color-gray-2);
   background: var(--sl-color-bg-sidebar);
   border-top: 1px solid var(--sl-color-hairline);
+}
+
+/* Calibrate Hero title & tagline size for Thai Prompt */
+.hero h1 {
+  font-size: clamp(1.9rem, 3.4vw, 2.65rem) !important;
+  line-height: 1.25 !important;
+}
+
+.hero .tagline {
+  font-size: clamp(0.98rem, 1.4vw, 1.12rem) !important;
+  line-height: 1.65 !important;
+}
+
+.sl-markdown-content h2 {
+  font-size: 1.35rem !important;
+  line-height: 1.35 !important;
+}
+
+.sl-markdown-content h3 {
+  font-size: 1.125rem !important;
+  line-height: 1.4 !important;
 }
 
 /* Hero buttons matched to commercium.work Brass & Ink */
@@ -338,23 +366,6 @@ nav.sidebar details > ul li a[aria-current='page'] {
   color: var(--sl-color-text-accent);
   border-radius: 0.25rem;
   font-weight: 600;
-}
-
-/* Balanced left & right whitespace on large/ultrawide screens */
-@media (min-width: 96rem) {
-  :root[data-has-sidebar] {
-    --__shell-offset: calc((100vw - 96rem) / 2);
-    --sl-content-inline-start: calc(var(--__shell-offset) + var(--sl-sidebar-width));
-  }
-
-  :root[data-has-sidebar] .sidebar-pane {
-    inset-inline-start: var(--__shell-offset) !important;
-    border-inline-start: 1px solid var(--sl-color-hairline);
-  }
-
-  :root[data-has-sidebar] .right-sidebar {
-    inset-inline-end: var(--__shell-offset) !important;
-  }
 }
 
 :root[data-has-sidebar] .sidebar-content {
