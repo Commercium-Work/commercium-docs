@@ -1,14 +1,17 @@
 ---
 import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
-import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 ---
 
 <div class="cm-header">
   <div class="cm-header-inner">
-    <div class="cm-left">
-      <SiteTitle />
-    </div>
+    <a href="/" class="cm-logo" aria-label="Commercium — หน้าแรก">
+      <span class="cm-logo-mark" aria-hidden="true">
+        <span class="cm-logo-diamond"></span>
+        <span class="cm-logo-letter">C</span>
+      </span>
+      <span class="cm-logo-name">Commercium</span>
+    </a>
     <div class="cm-right sl-hidden md:sl-flex print:hidden">
       <ThemeSelect />
       <LanguageSelect />
@@ -34,15 +37,69 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
     gap: 1.5rem;
   }
 
-  /* On docs pages (with sidebar), allow navbar to expand wider to match centered shell */
   :global(:root[data-has-sidebar]) .cm-header-inner {
     max-width: 96rem;
   }
 
-  .cm-left {
-    display: flex;
+  /* Exact match to commercium/src/components/Logo.astro */
+  .cm-logo {
+    display: inline-flex;
     align-items: center;
-    min-width: 0;
+    gap: 0.625rem; /* gap-2.5 */
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .cm-logo-mark {
+    position: relative;
+    display: grid;
+    width: 2rem; /* h-8 */
+    height: 2rem; /* w-8 */
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .cm-logo-diamond {
+    position: absolute;
+    inset: 0;
+    transform: rotate(45deg);
+    border-radius: 6px;
+    background: #0f1115; /* bg-ink */
+    transition: background-color 0.2s ease;
+  }
+
+  :global(:root[data-theme='dark']) .cm-logo-diamond {
+    background: #d9b56e; /* bg-brass-light */
+  }
+
+  .cm-logo:hover .cm-logo-diamond {
+    background: #8a6528; /* group-hover:bg-brass */
+  }
+
+  .cm-logo-letter {
+    position: relative;
+    font-family: 'Prompt', 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.875rem; /* text-sm */
+    font-weight: 700; /* font-bold */
+    line-height: 1;
+    color: #f6f4ef; /* text-paper */
+  }
+
+  :global(:root[data-theme='dark']) .cm-logo-letter {
+    color: #0f1115; /* text-ink */
+  }
+
+  .cm-logo-name {
+    font-family: 'Prompt', 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 600; /* font-semibold */
+    letter-spacing: -0.025em; /* tracking-tight */
+    line-height: 1;
+    color: #0f1115; /* text-ink */
+  }
+
+  :global(:root[data-theme='dark']) .cm-logo-name {
+    color: #f6f4ef; /* text-paper */
   }
 
   .cm-right {

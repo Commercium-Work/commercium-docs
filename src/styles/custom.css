@@ -4,6 +4,7 @@
  */
 
 :root {
+  --sl-nav-height: 4.5rem; /* h-18 = 72px, matches commercium.work */
   --sl-font: 'IBM Plex Sans Thai', 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
   --sl-font-heading: 'Prompt', 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
 
@@ -79,9 +80,17 @@ h1, h2, h3, h4, .site-title {
   color: #0f1115;
 }
 
-/* Header & sidebar polish */
+/* Header & sidebar polish (exact commercium.work navbar height, bg & border) */
 header.header {
+  height: 4.5rem;
+  border-bottom: 1px solid rgba(15, 17, 21, 0.2);
+  background: rgba(246, 244, 239, 0.95);
+  backdrop-filter: blur(12px);
+}
+
+:root[data-theme='dark'] header.header {
   border-bottom: 1px solid var(--sl-color-hairline);
+  background: rgba(15, 17, 21, 0.95);
 }
 
 .sidebar-pane {
