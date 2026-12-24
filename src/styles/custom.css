@@ -344,13 +344,19 @@ button[data-open-modal] {
 }
 
 /* Clear indented sub-menu hierarchy in sidebar (no numbered prefixes, compact height, no visible scrollbar) */
-.sidebar-pane {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+.sidebar-pane,
+.sidebar-content,
+nav.sidebar {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
 }
 
-.sidebar-pane::-webkit-scrollbar {
-  display: none;
+.sidebar-pane::-webkit-scrollbar,
+.sidebar-content::-webkit-scrollbar,
+nav.sidebar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 nav.sidebar .top-level {
