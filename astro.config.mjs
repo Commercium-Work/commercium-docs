@@ -5,8 +5,13 @@ export default defineConfig({
   site: 'https://docs.commercium.work',
   integrations: [
     starlight({
-      title: 'คู่มือการใช้งาน Commercium',
+      title: 'คู่มือ Commercium',
       description: 'คู่มือเรียนรู้ระบบหลังบ้านร้านค้าออนไลน์ Commercium ภาษาไทย ควบคู่กับวิดีโอสาธิตบน YouTube',
+      logo: {
+        src: './src/assets/logo.svg',
+        alt: 'Commercium',
+      },
+      credits: false,
       defaultLocale: 'root',
       locales: {
         root: {
@@ -14,6 +19,34 @@ export default defineConfig({
           lang: 'th',
         },
       },
+      components: {
+        Header: './src/components/Header.astro',
+      },
+      head: [
+        {
+          tag: 'meta',
+          attrs: { name: 'theme-color', content: '#0f1115' },
+        },
+        {
+          tag: 'link',
+          attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        },
+        {
+          tag: 'link',
+          attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
+        },
+        {
+          tag: 'link',
+          attrs: {
+            rel: 'stylesheet',
+            href: 'https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap',
+          },
+        },
+        {
+          tag: 'script',
+          content: `if (!localStorage.getItem('starlight-theme')) { localStorage.setItem('starlight-theme', 'light'); document.documentElement.dataset.theme = 'light'; }`,
+        },
+      ],
       social: {
         youtube: 'https://www.youtube.com/@commercium-th',
       },

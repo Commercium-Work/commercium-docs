@@ -1,23 +1,166 @@
+/* Commercium Design System — synced with commercium.work (src/styles/app.css)
+ * Palette: Paper (#f6f4ef), Ink (#0f1115), Brass (#8a6528), Emerald (#1e5a48)
+ * Fonts: Prompt (headings) + IBM Plex Sans Thai (body, Medium 500)
+ */
+
 :root {
-  --sl-font: 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+  --sl-font: 'IBM Plex Sans Thai', 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --sl-font-heading: 'Prompt', 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
+
+  /* Dark theme: Ink + Brass Light + Paper */
+  --sl-color-white: #f6f4ef;
+  --sl-color-gray-1: #efebe2;
+  --sl-color-gray-2: #cfc7b4;
+  --sl-color-gray-3: #9c927d;
+  --sl-color-gray-4: #5a554b;
+  --sl-color-gray-5: #2c313b;
+  --sl-color-gray-6: #181b21;
+  --sl-color-black: #0f1115;
+
+  --sl-color-accent-low: #2b2213;
+  --sl-color-accent: #d9b56e;
+  --sl-color-accent-high: #f1e6cf;
+
+  --sl-color-bg: #0f1115;
+  --sl-color-bg-nav: #15181e;
+  --sl-color-bg-sidebar: #15181e;
+  --sl-color-hairline: #2c313b;
+  --sl-color-hairline-light: #252932;
+
+  --cm-emerald: #1e5a48;
+  --cm-emerald-soft: #dcebe4;
+  --cm-brass-soft: #f1e6cf;
 }
 
+/* Light theme (default): exact commercium.work Paper + Brass + Ink */
+:root[data-theme='light'] {
+  --sl-color-white: #0f1115;
+  --sl-color-gray-1: #181b21;
+  --sl-color-gray-2: #252932;
+  --sl-color-gray-3: #57534a;
+  --sl-color-gray-4: #8f8572;
+  --sl-color-gray-5: #c2b79f;
+  --sl-color-gray-6: #efebe2;
+  --sl-color-gray-7: #f6f4ef;
+  --sl-color-black: #ffffff;
+
+  --sl-color-accent-low: #f1e6cf;
+  --sl-color-accent: #8a6528;
+  --sl-color-accent-high: #6d5120;
+
+  --sl-color-bg: #f6f4ef;
+  --sl-color-bg-nav: #f6f4ef;
+  --sl-color-bg-sidebar: #efebe2;
+  --sl-color-hairline: #c2b79f;
+  --sl-color-hairline-light: #ddd5c3;
+  --sl-color-text: #0f1115;
+  --sl-color-text-accent: #6d5120;
+}
+
+body {
+  font-weight: 500;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .site-title {
+  font-family: var(--sl-font-heading);
+  letter-spacing: -0.01em;
+}
+
+.site-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--sl-color-white) !important;
+}
+
+::selection {
+  background: var(--cm-brass-soft);
+  color: #0f1115;
+}
+
+/* Header & sidebar polish */
+header.header {
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+
+.sidebar-pane {
+  border-inline-end: 1px solid var(--sl-color-hairline);
+}
+
+/* Editorial flat hairline corners across cards & search */
+.card,
+.sl-link-card,
+.pagination-links a,
+button[data-open-modal] {
+  border-radius: 0.25rem !important;
+  border-color: var(--sl-color-hairline) !important;
+  box-shadow: none !important;
+}
+
+/* Crisp frame around real UI screenshots */
+.sl-markdown-content img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+  border: 1px solid var(--sl-color-hairline);
+  background: #ffffff;
+  margin-block: 1.25rem;
+}
+
+/* Hero buttons matched to commercium.work Brass & Ink */
+.hero .action.primary {
+  background: var(--sl-color-accent);
+  color: #ffffff;
+  border-radius: 0.25rem;
+  font-family: var(--sl-font-heading);
+  font-weight: 600;
+}
+
+:root[data-theme='dark'] .hero .action.primary {
+  color: #0f1115;
+}
+
+.hero .action.primary:hover {
+  background: var(--sl-color-accent-high);
+}
+
+/* Add-on badge: Emerald role from commercium.work */
 .addon-badge {
   display: inline-block;
-  padding: 0.15rem 0.6rem;
-  border-radius: 9999px;
+  padding: 0.2rem 0.65rem;
+  border-radius: 0.25rem;
   font-size: 0.8rem;
   font-weight: 600;
-  background: var(--sl-color-accent-low);
-  color: var(--sl-color-accent-high);
-  border: 1px solid var(--sl-color-accent);
+  background: var(--cm-emerald-soft);
+  color: var(--cm-emerald);
+  border: 1px solid #9ec4b4;
   margin-bottom: 1rem;
 }
 
+:root[data-theme='dark'] .addon-badge {
+  background: #14332a;
+  color: #b7e2d0;
+  border-color: #2f6e59;
+}
+
+/* YouTube tutorial pairing card */
 .video-box {
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
   padding: 1rem 1.25rem;
-  border-radius: 0.5rem;
+  border-radius: 0.25rem;
   border: 1px solid var(--sl-color-hairline);
-  background: var(--sl-color-bg-nav);
+  border-inline-start: 3px solid var(--sl-color-accent);
+  background: var(--sl-color-bg-sidebar);
+}
+
+.video-box a {
+  color: var(--sl-color-text-accent);
+  font-weight: 600;
+}
+
+.video-box ul {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
 }
