@@ -343,22 +343,52 @@ button[data-open-modal] {
   border: 1px solid var(--sl-color-gray-4) !important;
 }
 
-/* Clear indented sub-menu hierarchy in sidebar (no numbered prefixes) */
+/* Clear indented sub-menu hierarchy in sidebar (no numbered prefixes, compact height, no visible scrollbar) */
+.sidebar-pane {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.sidebar-pane::-webkit-scrollbar {
+  display: none;
+}
+
+nav.sidebar .top-level {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+nav.sidebar .top-level > li {
+  margin: 0 !important;
+}
+
+nav.sidebar summary {
+  padding-block: 0.28rem !important;
+  padding-inline: 0.35rem !important;
+  line-height: 1.35 !important;
+}
+
 nav.sidebar summary .group-label span.large {
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--sl-color-white);
 }
 
 nav.sidebar details > ul {
+  margin-top: 0.15rem !important;
+  margin-bottom: 0.25rem !important;
   margin-inline-start: 0.55rem !important;
   padding-inline-start: 0.9rem !important;
   border-inline-start: 1.5px solid var(--sl-color-hairline) !important;
 }
 
 nav.sidebar details > ul li a {
+  padding-block: 0.25rem !important;
   padding-inline-start: 0.55rem !important;
-  font-size: 0.875rem;
+  font-size: 0.825rem;
   font-weight: 500;
+  line-height: 1.35 !important;
 }
 
 nav.sidebar details > ul li a[aria-current='page'] {
@@ -372,6 +402,7 @@ nav.sidebar details > ul li a[aria-current='page'] {
   display: flex;
   flex-direction: column;
   min-height: 100%;
+  padding-block: 0.85rem !important;
 }
 
 
