@@ -59,6 +59,7 @@ export default defineConfig({
           items: [
             { label: 'ตั้งค่าชื่อร้าน โลโก้ และข้อมูลติดต่อ', slug: 'getting-started/store-settings' },
             { label: 'เข้าสู่ระบบหลังบ้านและภาพรวมเมนู', slug: 'getting-started/admin-overview-login' },
+            { label: 'อ่านแดชบอร์ดและสถิติร้านค้า', slug: 'getting-started/dashboard-overview' },
             { label: 'โปรไฟล์ เปลี่ยนรหัสผ่าน และ 2FA', slug: 'getting-started/profile-password' },
             { label: 'ภาษาไทย ฟอนต์ พ.ศ. และ PDF ภาษาไทย', slug: 'getting-started/thai-language-fonts' },
             { label: 'เปลี่ยนชื่อโดเมน (Domain)', slug: 'getting-started/change-domain' },
@@ -91,6 +92,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { label: 'จัดการออเดอร์ ตรวจสลิป และอินวอยซ์', slug: 'orders-and-returns/manage-orders-invoices' },
+            { label: 'ใบแจ้งหนี้ PDF และตั้งค่าเลขที่บิล', slug: 'orders-and-returns/invoices-pdf' },
             { label: 'จัดส่ง เลขพัสดุ และเอกสารใบปะหน้า', slug: 'orders-and-returns/shipments-and-labels' },
             { label: 'ยกเลิก คืนเงิน และประวัติธุรกรรม', slug: 'orders-and-returns/refunds-and-transactions' },
             { label: 'ตารางการจองและนัดหมาย (Bookings)', slug: 'orders-and-returns/sales-bookings' },
@@ -106,6 +108,7 @@ export default defineConfig({
             { label: 'โอนธนาคาร COD และบัตรเครดิต', slug: 'payment-shipping-tax/bank-cod-gateway' },
             { label: 'ชำระเงินออนไลน์ (Stripe / PayPal)', slug: 'payment-shipping-tax/online-payment-gateways' },
             { label: 'ส่งฟรีและค่าส่งราคาเดียว', slug: 'payment-shipping-tax/shipping-rates' },
+            { label: 'ขนส่งเอกชน (Kerry / Flash / J&T)', slug: 'payment-shipping-tax/kerry-flash-workflow' },
             { label: 'ไปรษณีย์ไทย และ Kerry / Flash', slug: 'payment-shipping-tax/thailand-post-and-couriers' },
             { label: 'ตั้งค่าภาษีมูลค่าเพิ่ม (VAT 7%)', slug: 'payment-shipping-tax/vat-tax' },
           ],
@@ -115,6 +118,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { label: 'คูปองและซื้อ 1 แถม 1 (Cart Rules)', slug: 'customers-marketing-seo/coupons-and-bogo' },
+            { label: 'โปรโมชันซื้อ 1 แถม 1 (BOGO)', slug: 'customers-marketing-seo/buy-1-get-1' },
             { label: 'ลดราคาทั้งหมวด (Catalog Rules)', slug: 'customers-marketing-seo/catalog-discounts' },
             { label: 'ข้อมูลลูกค้า รีวิว และ PDPA', slug: 'customers-marketing-seo/customers-reviews-pdpa' },
             { label: 'จัดการและอนุมัติรีวิวสินค้า', slug: 'customers-marketing-seo/product-reviews' },
@@ -129,8 +133,10 @@ export default defineConfig({
           label: 'ตกแต่งหน้าร้าน ธีม และ CMS',
           collapsed: true,
           items: [
-            { label: 'เปลี่ยนธีม แบนเนอร์ และหน้าแรก', slug: 'storefront-design/themes-and-banners' },
+            { label: 'เปลี่ยนธีม แบนเนอร์ และตกแต่งหน้าแรก', slug: 'storefront-design/themes-and-banners' },
+            { label: 'ส่วนประกอบหน้าแรกและสไลด์แบนเนอร์', slug: 'storefront-design/home-sections' },
             { label: 'หน้า CMS แถบประกาศ และท้ายเว็บ', slug: 'storefront-design/cms-and-footer' },
+            { label: 'แถบประกาศ Footer และ CSS/JS เสริม', slug: 'storefront-design/announcement-footer-scripts' },
             { label: 'ใช้ Magic AI ช่วยเขียนสินค้า', slug: 'storefront-design/magic-ai' },
           ],
         },
@@ -161,8 +167,16 @@ export default defineConfig({
           label: 'คู่มือหน้าร้านสำหรับลูกค้า',
           collapsed: true,
           items: [
-            { label: 'สำหรับลูกค้าทั่วไป (B2C)', slug: 'buyer-guide/b2c-shopping-guide' },
-            { label: 'สำหรับลูกค้าองค์กร (B2B)', slug: 'buyer-guide/b2b-buyer-guide' },
+            { label: 'ภาพรวมลูกค้าทั่วไป (B2C)', slug: 'buyer-guide/b2c-shopping-guide' },
+            { label: 'B2C: สมัคร สั่งซื้อ และติดตามออเดอร์', slug: 'buyer-guide/b2c-checkout-tracking' },
+            { label: 'B2C: บัญชีส่วนตัวและสมุดที่อยู่', slug: 'buyer-guide/b2c-account-addresses' },
+            { label: 'B2C: รีวิว รายการโปรด และเปรียบเทียบ', slug: 'buyer-guide/b2c-reviews-wishlist' },
+            { label: 'B2C: คืนสินค้า (RMA) และ PDPA', slug: 'buyer-guide/b2c-rma-pdpa' },
+            { label: 'ภาพรวมลูกค้าองค์กร (B2B)', slug: 'buyer-guide/b2b-buyer-guide' },
+            { label: 'B2B: วงเงินเครดิตและใบสั่งซื้อ (PO)', slug: 'buyer-guide/b2b-credit-po-tracking' },
+            { label: 'B2B: พนักงานจัดซื้อและสิทธิ์อนุมัติ', slug: 'buyer-guide/b2b-team-approvals' },
+            { label: 'B2B: สั่งซื้อด่วน (Quick Order)', slug: 'buyer-guide/b2b-quick-order' },
+            { label: 'B2B: เจรจาใบเสนอราคา (RFQ)', slug: 'buyer-guide/b2b-rfq-negotiation' },
           ],
         },
         {
