@@ -1,0 +1,26 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import CookieBanner from './CookieBanner.astro';
+---
+
+<Default><slot /></Default>
+<div class="cm-cookie-pref-link">
+  <a href="#cookie-preferences" data-cookie-preferences>ตั้งค่าคุกกี้</a>
+</div>
+<CookieBanner />
+
+<style>
+  .cm-cookie-pref-link {
+    margin-top: 0.75rem;
+    font-size: 0.8125rem;
+    text-align: center;
+  }
+  .cm-cookie-pref-link a {
+    color: var(--sl-color-gray-3);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .cm-cookie-pref-link a:hover {
+    color: var(--sl-color-text);
+  }
+</style>

@@ -23,6 +23,7 @@ export default defineConfig({
         Header: './src/components/Header.astro',
         Sidebar: './src/components/Sidebar.astro',
         TableOfContents: './src/components/TableOfContents.astro',
+        Footer: './src/components/Footer.astro',
       },
       head: [
         {
@@ -49,8 +50,36 @@ export default defineConfig({
           content: `if (!localStorage.getItem('starlight-theme')) { localStorage.setItem('starlight-theme', 'light'); document.documentElement.dataset.theme = 'light'; }`,
         },
         {
+          tag: 'meta',
+          attrs: { property: 'og:image', content: 'https://commercium.work/assets/og/default-1200x630.png' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:secure_url', content: 'https://commercium.work/assets/og/default-1200x630.png' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:type', content: 'image/png' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:width', content: '1200' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:height', content: '630' },
+        },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:image', content: 'https://commercium.work/assets/og/default-1200x630.png' },
+        },
+        {
           tag: 'script',
-          content: `(function(){if(location.hostname!=='docs.commercium.work')return;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=GTM-NHCC6QLD';document.head.appendChild(g);})();`,
+          content: `(function(){if(location.hostname!=='docs.commercium.work')return;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;function st(c){var a=c&&c.analytics?'granted':'denied',ad=c&&c.advertising?'granted':'denied';return{analytics_storage:a,ad_storage:ad,ad_user_data:ad,ad_personalization:ad};}var saved=null;try{saved=JSON.parse(localStorage.getItem('commercium-consent')||'null');}catch(e){}var first=st(saved);first.wait_for_update=500;gtag('consent','default',first);addEventListener('commercium:consent',function(e){gtag('consent','update',st(e.detail));});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=GTM-NHCC6QLD';document.head.appendChild(g);})();`,
+        },
+        {
+          tag: 'script',
+          content: `(function(){if(location.hostname!=='docs.commercium.work')return;(function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments);};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=true;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);})(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');var saved=null;try{saved=JSON.parse(localStorage.getItem('commercium-consent')||'null');}catch(e){}window.fbq('consent',saved&&saved.advertising?'grant':'revoke');window.fbq('init','1136871148974025');window.fbq('track','PageView');addEventListener('commercium:consent',function(e){window.fbq('consent',e.detail&&e.detail.advertising?'grant':'revoke');});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var u;try{u=new URL(a.href,location.href);}catch(err){return;}if(/(^|\\.)line\\.me$/.test(u.hostname)){window.fbq('track','Contact',{content_name:'LINE OA',content_category:location.pathname});}else if(/^(m\\.me|(www\\.)?messenger\\.com)$/.test(u.hostname)){window.fbq('track','Contact',{content_name:'Messenger',content_category:location.pathname});}},true);})();`,
         },
       ],
       social: {

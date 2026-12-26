@@ -1,0 +1,161 @@
+---
+// Lightweight Thai cookie consent banner matching commercium.work's CookieBanner.
+// Stores choice under localStorage "commercium-consent" and dispatches "commercium:consent"
+// so Meta Pixel (and GTM) update consent cleanly on docs.commercium.work.
+---
+<div id="cm-cookie-banner" hidden class="cm-cookie-banner" role="region" aria-label="การใช้คุกกี้">
+  <div class="cm-cookie-card">
+    <p class="cm-cookie-title">การใช้คุกกี้</p>
+    <p class="cm-cookie-desc">
+      เราใช้คุกกี้เพื่อให้เว็บไซต์ทำงานได้อย่างถูกต้องและปรับปรุงประสบการณ์ใช้งาน เลือกประเภทคุกกี้ที่คุณยอมรับได้ด้านล่าง
+    </p>
+    <div class="cm-cookie-options">
+      <label class="cm-cookie-opt is-disabled"><input type="checkbox" checked disabled> จำเป็น</label>
+      <label class="cm-cookie-opt"><input type="checkbox" id="cm-cookie-analytics"> วิเคราะห์การใช้งาน</label>
+      <label class="cm-cookie-opt"><input type="checkbox" id="cm-cookie-ads"> โฆษณา</label>
+    </div>
+    <div class="cm-cookie-actions">
+      <button type="button" id="cm-cookie-accept-all" class="cm-cookie-btn cm-cookie-btn-primary">ยอมรับทั้งหมด</button>
+      <button type="button" id="cm-cookie-save" class="cm-cookie-btn cm-cookie-btn-ghost">บันทึกที่เลือก</button>
+      <button type="button" id="cm-cookie-necessary" class="cm-cookie-btn cm-cookie-btn-ghost">ยอมรับเฉพาะที่จำเป็น</button>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+(function () {
+  var KEY = 'commercium-consent';
+  var banner = document.getElementById('cm-cookie-banner');
+  if (!banner) return;
+  var analytics = document.getElementById('cm-cookie-analytics');
+  var ads = document.getElementById('cm-cookie-ads');
+  function read() {
+    try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; }
+  }
+  function save(v) {
+    try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {}
+    banner.hidden = true;
+    window.dispatchEvent(new CustomEvent('commercium:consent', { detail: v }));
+  }
+  function open() {
+    var c = read() || {};
+    analytics.checked = !!c.analytics;
+    ads.checked = !!c.advertising;
+    banner.hidden = false;
+  }
+  document.getElementById('cm-cookie-accept-all').addEventListener('click', function () {
+    save({ analytics: true, advertising: true });
+  });
+  document.getElementById('cm-cookie-save').addEventListener('click', function () {
+    save({ analytics: analytics.checked, advertising: ads.checked });
+  });
+  document.getElementById('cm-cookie-necessary').addEventListener('click', function () {
+    save({ analytics: false, advertising: false });
+  });
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-cookie-preferences]');
+    if (t) { e.preventDefault(); open(); }
+  });
+  if (!read()) open();
+  else window.dispatchEvent(new CustomEvent('commercium:consent', { detail: read() }));
+})();
+</script>
+
+<style>
+  .cm-cookie-banner {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 60;
+    padding: 0.75rem;
+  }
+  @media (min-width: 640px) {
+    .cm-cookie-banner { padding: 1rem; }
+  }
+  .cm-cookie-card {
+    max-width: 42rem;
+    margin-inline: auto;
+    border-radius: 1rem;
+    border: 1px solid #e2ddd2;
+    background: #ffffff;
+    color: #0f1115;
+    padding: 1.25rem;
+    box-shadow: 0 20px 50px rgba(15, 17, 21, 0.16);
+    font-family: 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
+  }
+  :global(:root[data-theme='dark']) .cm-cookie-card {
+    background: #171a21;
+    border-color: #2b303c;
+    color: #f6f4ef;
+  }
+  .cm-cookie-title {
+    margin: 0;
+    font-family: 'Prompt', 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  .cm-cookie-desc {
+    margin: 0.35rem 0 0;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: #5b5f69;
+  }
+  :global(:root[data-theme='dark']) .cm-cookie-desc {
+    color: #a8adb8;
+  }
+  .cm-cookie-options {
+    margin-top: 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    font-size: 0.875rem;
+  }
+  .cm-cookie-opt {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+  }
+  .cm-cookie-opt.is-disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .cm-cookie-opt input {
+    accent-color: #8a6528;
+  }
+  .cm-cookie-actions {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .cm-cookie-btn {
+    border-radius: 9999px;
+    padding: 0.55rem 1.1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
+    border: 1px solid transparent;
+    font-family: inherit;
+  }
+  .cm-cookie-btn-primary {
+    background: #0f1115;
+    color: #f6f4ef;
+  }
+  :global(:root[data-theme='dark']) .cm-cookie-btn-primary {
+    background: #d9b56e;
+    color: #0f1115;
+  }
+  .cm-cookie-btn-ghost {
+    background: transparent;
+    border-color: #d5cfc3;
+    color: inherit;
+  }
+  :global(:root[data-theme='dark']) .cm-cookie-btn-ghost {
+    border-color: #363c4a;
+  }
+  .cm-cookie-btn:hover {
+    opacity: 0.9;
+  }
+</style>
