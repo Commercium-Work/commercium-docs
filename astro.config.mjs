@@ -48,6 +48,10 @@ export default defineConfig({
           tag: 'script',
           content: `if (!localStorage.getItem('starlight-theme')) { localStorage.setItem('starlight-theme', 'light'); document.documentElement.dataset.theme = 'light'; }`,
         },
+        {
+          tag: 'script',
+          content: `(function(){if(location.hostname!=='docs.commercium.work')return;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=GTM-NHCC6QLD';document.head.appendChild(g);})();`,
+        },
       ],
       social: {
         youtube: 'https://www.youtube.com/@commercium-th',
